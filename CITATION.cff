@@ -8,6 +8,7 @@ authors:
     website: "https://github.com/muhuuh"
 date-released: "2026-12-24"
 version: "1.0.0"
+doi: "10.5281/zenodo.25591957"
 repository-code: "https://github.com/muhuuh/fejes-toth-angle-sums"
 license: Apache-2.0
 abstract: >-

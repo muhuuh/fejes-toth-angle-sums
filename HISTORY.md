@@ -38,7 +38,7 @@ Some other texts from December 2026 are listed in the [introduction](part0_intro
 ## Contributors
 
 - L. Fejes Tóth asked the question. The authors in the table above and in the [references](part0_intro.md#references) proved the known cases and the tools that we use.
-- [@muhuuh](https://github.com/muhuuh) chose the problem, set the goals, made the strategic calls and directed the work. After others had settled three dimensions, @muhuuh decided to continue in four dimensions, with every number of lines as the goal, and then in the higher dimensions. Result 2 and the cases of 9, 10 and 11 lines came out of that decision.
+- [@muhuuh](https://github.com/muhuuh) chose the problem and directed the work.
 - Claude agents wrote the proofs, the programs and the exposition. A second agent, which had not written it, read every part.
 - The Lean files use [Mathlib](https://github.com/leanprover-community/mathlib4). See [NOTICE](NOTICE) and [LICENSE](LICENSE).
 
@@ -53,7 +53,8 @@ The work began on 21 December 2026, and we found the proofs independently. We fo
 | 22 December | At most 2d lines in every dimension, then result 3. The last open pattern, five lines with only acute angles, was closed with two exact certificates. |
 | 24 December | Result 5. The attempt to write a short proof for Lean gave a stronger theorem than the first proof on paper. |
 | 24 December | Result 4 in its present form. Writing the first proof out removed its only computer step. The search for a short Lean proof then improved the constant from 6 to 3.5. |
+| 24 December | First publication on GitHub. Zenodo archives [version 1.0.0](https://github.com/muhuuh/fejes-toth-angle-sums/tree/v1.0.0): [DOI 10.5281/zenodo.25591957](https://doi.org/10.5281/zenodo.25591957). |
 
 ## How to cite
 
-Use the [citation file](CITATION.cff). For the conjecture, cite [Fejes Tóth](https://doi.org/10.1007/BF02063286). For the known cases, cite the papers in the table above.
+Cite version 1.0.0 using [DOI 10.5281/zenodo.25591957](https://doi.org/10.5281/zenodo.25591957) or the [citation file](CITATION.cff). For the conjecture, cite [Fejes Tóth](https://doi.org/10.1007/BF02063286). For the known cases, cite the papers in the table above.

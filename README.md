@@ -17,7 +17,7 @@ The same question makes sense in a space of any dimension d, with d piles at rig
 
 We found all of these results ourselves and independently, the first three on 22 December 2026 and the two families on 24 December 2026.
 
-[Illustrated guide](ONE_PAGER.md) · [Full mathematical proof](part0_intro.md) · [Verify](VERIFY.md) · [Lean proofs](lean/README.md) · [History and credit](HISTORY.md)
+[Illustrated guide](ONE_PAGER.md) · [Full mathematical proof](part0_intro.md) · [Verify](VERIFY.md) · [Lean proofs](lean/README.md) · [History and credit](HISTORY.md) · [DOI 10.5281/zenodo.25591957](https://doi.org/10.5281/zenodo.25591957)
 
 [![Six lines through one point of ordinary space turn from an even spread into three piles at right angles. The sum of the 15 angles between them grows from 952 to 1080 degrees.](figures/six-lines.gif)](ONE_PAGER.md)
 
@@ -143,8 +143,8 @@ The next steps are a Lean proof of result 2 and a small value for N₀(4). If yo
 - L. Fejes Tóth asked the question in [1959](https://doi.org/10.1007/BF02063286) for three dimensions.
 - The plane was settled by [F. Fodor, V. Vígh and T. Zarnócz](https://doi.org/10.1007/s00013-015-0847-1) (2016) and by [D. Bilyk and R. W. Matzke](https://arxiv.org/abs/1801.07837) (2019), three-dimensional space by [S. Chen, Y. Hu and Z.-F. Xu](https://github.com/ZhefengXu/On-the-Fejes-Toth-problem-in-dimension-three) (2026). Result 3 uses the method of Chen, Hu and Xu, and result 1 starts from their theorem.
 - [B. Stone](https://github.com/blakestone-x/math) (2026) has the lines with at most two nonzero coordinates in one common basis, with all best arrangements among them, and also states the cases of d + 1 and d + 2 lines.
-- [@muhuuh](https://github.com/muhuuh) chose the problem, set the goals and directed the work. Claude agents wrote the Lean proofs and these pages, including the written proofs. [Contributors](HISTORY.md#contributors)
+- [@muhuuh](https://github.com/muhuuh) chose the problem and directed the work. Claude agents wrote the Lean proofs and these pages, including the written proofs. [Contributors](HISTORY.md#contributors)
 
 [Dates, evidence and other recent texts](HISTORY.md) · [All references](part0_intro.md#references)
 
-To cite this work, use the [citation file](CITATION.cff). For the cases above please cite the papers named there. The files are available under the [Apache License 2.0](LICENSE). [Notice](NOTICE)
+To cite this work, use [DOI 10.5281/zenodo.25591957](https://doi.org/10.5281/zenodo.25591957) or the [citation file](CITATION.cff). For the cases above please cite the papers named there. The files are available under the [Apache License 2.0](LICENSE). [Notice](NOTICE)

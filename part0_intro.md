@@ -1,6 +1,6 @@
 # Sums of angles between lines in dimensions four and higher
 
-[Homepage](README.md) · [Illustrated guide](ONE_PAGER.md) · [Full proof](part0_intro.md) · [Verify](VERIFY.md) · [History and credit](HISTORY.md)
+[Homepage](README.md) · [Illustrated guide](ONE_PAGER.md) · [Full proof](part0_intro.md) · [Verify](VERIFY.md) · [History and credit](HISTORY.md) · [DOI 10.5281/zenodo.25591957](https://doi.org/10.5281/zenodo.25591957)
 
 *Version of 24 December 2026, by [@muhuuh](https://github.com/muhuuh) with Claude. No mathematician has reviewed it yet. Theorems 4 and 5 and their corollaries are proved in Lean (folder `lean/`), the other theorems are not.*
 

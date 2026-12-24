@@ -22,6 +22,8 @@ You need Python 3 with numpy, for the tests also mpmath, and for part 1 a C++ co
 
 `SHA256SUMS.txt` lists the checksums of all program and data files: `sha256sum -c SHA256SUMS.txt`.
 
+To check the archived version, download and extract `fejes-toth-angle-sums-1.0.0.zip` from Zenodo ([DOI 10.5281/zenodo.25591957](https://doi.org/10.5281/zenodo.25591957)). Use the extracted folder `fejes-toth-angle-sums-1.0.0` in place of a clone. The archive includes checksums for all files.
+
 ## Part 1: the average angle in dimensions 4 to 52
 
 ```
