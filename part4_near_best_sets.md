@@ -48,7 +48,7 @@ Let $`a(x)=\frac{2}{\pi}\arcsin\sqrt{x}`$ on $`[0,1]`$. Then $`\kappa_b(y)=a(y_b
 *Two planes with one common axis,* say $`y\in\mathrm{span}(f_1,f_2)`$ and $`z\in\mathrm{span}(f_1,f_3)`$. The labels agree only if both are $`1`$. The crosses of the two planes are independent. So $`\mathbb{P}(L(y)=L(z))=uv`$ with $`u=\kappa_1(y)`$, $`v=\kappa_1(z)`$. On the other side $`|y\cdot z|=|y_1z_1|=\sin\frac{\pi u}{2}\sin\frac{\pi v}{2}`$. So we have to show
 
 ```math
-\sin\frac{\pi uv}{2}\le\sin\frac{\pi u}{2}\ \sin\frac{\pi v}{2}\qquad(0\le u,v\le 1). \tag{4.1}
+\sin\frac{\pi uv}{2}\le\sin\frac{\pi u}{2}\ \sin\frac{\pi v}{2}\qquad(0\le u,v\le 1).\qquad\text{(4.1)}
 ```
 
 If $`u=0`$ or $`v=0`$, this is trivial. Let $`\ell(w)=\log\sin(\frac{\pi}{2}e^{-w})`$ for $`w\ge 0`$. Then $`\ell(0)=0`$ and $`\ell'(w)=-\eta\cot\eta`$ with $`\eta=\frac{\pi}{2}e^{-w}`$. The function $`\eta\cot\eta`$ is decreasing on $`(0,\pi)`$, because its derivative is $`(\sin\eta\cos\eta-\eta)/\sin^2\eta\le 0`$. And $`\eta`$ is decreasing in $`w`$. So $`\ell'`$ is decreasing, $`\ell`$ is concave with $`\ell(0)=0`$, and $`\ell(w+w')\le\ell(w)+\ell(w')`$. Take $`u=e^{-w}`$, $`v=e^{-w'}`$.
@@ -58,7 +58,7 @@ If $`u=0`$ or $`v=0`$, this is trivial. Let $`\ell(w)=\log\sin(\frac{\pi}{2}e^{-
 **Counting.** Suppose that every line of $`V`$ gets a random label from $`\lbrace 1,\dots,d\rbrace`$. The labels form a random partition of $`V`$ into at most $`d`$ classes. Let $`C`$ be the expected number of pairs $`i\lt j`$ with $`L(x_i)=L(x_j)`$. The number of pairs inside the classes is smallest if the class sizes differ by at most $`1`$ (otherwise move a line from a largest to a smallest class). So
 
 ```math
-C\ge T_d(N). \tag{4.2}
+C\ge T_d(N).\qquad\text{(4.2)}
 ```
 
 **Corollary 4.1 (adding bases).** Let $`W`$ be a list of lines of $`\mathbb{R}^d`$ with $`\kappa(W)\ge T_d(|W|)`$. If any number of orthonormal bases of $`\mathbb{R}^d`$ is added to $`W`$, then the bound also holds for the new list.
@@ -86,7 +86,7 @@ A-S=\sum_{j=3}^d\left[a(w_j+x_j)-a(w_j)\right].
 Here $`x_j\le x_2\le w_j`$ and $`w_j+x_j\le 1-x_1\le 1-x_j`$. So the lemma follows from the inequality
 
 ```math
-a(w+x)-a(w)\le\frac59\ a(x)\qquad\text{for }0\le x\le w\le 1-2x, \tag{4.3}
+a(w+x)-a(w)\le\frac59\ a(x)\qquad\text{for }0\le x\le w\le 1-2x,\qquad\text{(4.3)}
 ```
 
 which gives $`A-S\le\frac59A`$.
@@ -120,7 +120,7 @@ Let $`F`$ be a frame and $`t`$ any line. We number the axes such that $`|t_1|\ge
 **Label of $`t`$.** If $`A(t)=0`$, then $`t=\hat t`$ and $`L(t)=L(\hat t)`$. Let $`A(t)\gt 0`$. If $`L(\hat t)=b`$, then we keep this label, $`L(t)=b`$, with the probability
 
 ```math
-\frac{\kappa_b(t)}{\kappa_b(\hat t)} . \tag{4.4}
+\frac{\kappa_b(t)}{\kappa_b(\hat t)} .\qquad\text{(4.4)}
 ```
 
 If the label is not kept, then $`L(t)`$ is drawn from the axes $`j\ge 3`$, with the probabilities $`\kappa_j(t)/A(t)`$. These draws are independent of the crosses and of the draws of all other lines; two copies of the same line also draw separately. All lines use the same crosses.
@@ -160,7 +160,7 @@ Let $`V_0`$ be the special part of $`V`$, that is the list of all lines of the g
 **Choice of the frame.** We choose an orthonormal basis $`F_s`$ of each part $`W_s`$, and $`F`$ is the union of the $`F_s`$. If $`q_s=0`$, then $`F_s`$ is any orthonormal basis of $`W_s`$. If $`q_s\ge 1`$, then $`F_s`$ is that one of the $`q_s`$ given bases $`B`$ of $`W_s`$ for which $`\sum_{i=1}^m\sum_{z\in B}\kappa(t_i,z)`$ is smallest. The smallest of $`q_s`$ numbers is at most their mean. So for every $`s`$
 
 ```math
-q_s\sum_{i=1}^m\ \sum_{f_b\in F_s}\kappa_b(t_i)\ \le\ \sum_{i=1}^m\ \sum_{z\in V_0,\ z\in W_s}\kappa(t_i,z), \tag{4.5}
+q_s\sum_{i=1}^m\ \sum_{f_b\in F_s}\kappa_b(t_i)\ \le\ \sum_{i=1}^m\ \sum_{z\in V_0,\ z\in W_s}\kappa(t_i,z),\qquad\text{(4.5)}
 ```
 
 where the last sum runs over the lines of the given bases of $`W_s`$.
@@ -178,7 +178,7 @@ where the last sum runs over the lines of the given bases of $`W_s`$.
 We sum over $`i`$ and use (4.5). All brackets $`\kappa_b(t_i)-\mathbb{P}(L(t_i)=b)`$ are $`\ge 0`$ by Lemma 4 (a), and all $`q_s`$ are $`\ge q`$. So
 
 ```math
-\sum_{i=1}^m\sum_{z\in V_0}\left[\kappa(t_i,z)-\mathbb{P}(L(t_i)=L(z))\right]\ \ge\ q\sum_{i=1}^m\sum_{b=1}^d\left(\kappa_b(t_i)-\mathbb{P}(L(t_i)=b)\right)=q\sum_{i=1}^mS(t_i). \tag{4.6}
+\sum_{i=1}^m\sum_{z\in V_0}\left[\kappa(t_i,z)-\mathbb{P}(L(t_i)=L(z))\right]\ \ge\ q\sum_{i=1}^m\sum_{b=1}^d\left(\kappa_b(t_i)-\mathbb{P}(L(t_i)=b)\right)=q\sum_{i=1}^mS(t_i).\qquad\text{(4.6)}
 ```
 
 **Step 3: two further lines.** Let $`\mu_i`$ be the number of indices $`k`$ with $`t_k=t_i`$ as lines. If $`t_i=t_k`$, then $`\mathbb{P}(L(t_i)=L(t_k))\le 1=\kappa(t_i,t_k)`$. If $`t_i\ne t_k`$, we use Lemma 5. So
@@ -190,7 +190,7 @@ We sum over $`i`$ and use (4.5). All brackets $`\kappa_b(t_i)-\mathbb{P}(L(t_i)=
 **Step 4: sum.** Steps 1 to 3 give
 
 ```math
-\kappa(V)-C\ \ge\ \sum_{i=1}^m\left(q-\frac72(m-\mu_i)\right)S(t_i). \tag{4.7}
+\kappa(V)-C\ \ge\ \sum_{i=1}^m\left(q-\frac72(m-\mu_i)\right)S(t_i).\qquad\text{(4.7)}
 ```
 
 If all further lines are equal, then $`\mu_i=m`$, and the right side is $`\ge 0`$, because $`S\ge 0`$. If $`q\ge\frac72(m-1)`$, it is $`\ge 0`$ because $`\mu_i\ge 1`$. So $`\kappa(V)\ge C\ge T_d(N)`$ by (4.2). ∎
@@ -218,7 +218,7 @@ If all further lines are equal, then $`\mu_i=m`$, and the right side is $`\ge 0`
 Put $`\alpha(s)=\frac{2}{\pi}\arcsin s`$ for $`s\in[0,1]`$, so $`\alpha(s)=a(s^2)`$ with $`a`$ from Section 4.1. For lines spanned by vectors $`x,y\ne 0`$ we have $`\kappa(x,y)=\alpha\big(\frac{|x\cdot y|}{|x||y|}\big)`$. We use two facts:
 
 ```math
-\alpha(s)\alpha(t)\le\alpha(st)\quad(s,t\in[0,1]),\qquad \alpha(s_1)+\dots+\alpha(s_n)\le\alpha(s_1+\dots+s_n)\quad(s_i\ge 0,\ s_1+\dots+s_n\le 1). \tag{4.8}
+\alpha(s)\alpha(t)\le\alpha(st)\quad(s,t\in[0,1]),\qquad \alpha(s_1)+\dots+\alpha(s_n)\le\alpha(s_1+\dots+s_n)\quad(s_i\ge 0,\ s_1+\dots+s_n\le 1).\qquad\text{(4.8)}
 ```
 
 The first one is (4.1), with $`s=\sin\frac{\pi u}2`$ and $`t=\sin\frac{\pi v}2`$. The second one holds because $`\alpha`$ is convex with $`\alpha(0)=0`$.

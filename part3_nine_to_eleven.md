@@ -21,7 +21,7 @@ Theorem 3 follows from an inequality for one vector $`u`$, which is then average
 **The quantities.** Let $`u\in\mathbb R^4`$ and let $`V=(x_1,\dots,x_n)`$ be unit vectors. We replace $`x_i`$ by $`-x_i`$ where necessary, so that $`a_i=u\cdot x_i\ge 0`$. Put $`t_i=a_i^2`$, $`c_{ij}=x_i\cdot x_j`$, $`c^+=\max(c,0)`$, $`L=|u|^2`$ and
 
 ```math
-H_{ij}=\min_{p,q\ge 0}\Bigl[(a_i-p)^2+(a_j-q)^2+2c_{ij}^+\ pq\Bigr]. \tag{3.1}
+H_{ij}=\min_{p,q\ge 0}\Bigl[(a_i-p)^2+(a_j-q)^2+2c_{ij}^+\ pq\Bigr].\qquad\text{(3.1)}
 ```
 
 We call $`H_{ij}`$ the *pair cost*. Let $`T(V)=\sum_i t_i`$, $`H(V)=\sum_{i\lt j}H_{ij}`$ and $`F_k(V)=kT(V)-H(V)`$.
@@ -41,7 +41,7 @@ If $`a_i=0`$, then $`t_i=0`$ and $`H_{ij}=0`$ for all $`j`$. Such a line changes
 We say that $`j`$ *covers* $`i`$ if $`c_{ij}\gt 0`$ and $`a_i\le c_{ij}a_j`$. For two equal lines this would hold in both directions; then we only say that the one with the smaller index covers the other. Following "is covered by" we never return to the same line, because $`a_i\le a_j`$ with equality only for equal lines. A pair is *free* if it is acute and none of the two lines covers the other, that is, $`a_i\gt c_{ij}a_j`$ and $`a_j\gt c_{ij}a_i`$. For a free pair $`c_{ij}\lt 1`$, and we put
 
 ```math
-b_{ij}=\frac{a_i-c_{ij}a_j}{1-c_{ij}^2}\gt 0 . \tag{3.2}
+b_{ij}=\frac{a_i-c_{ij}a_j}{1-c_{ij}^2}\gt 0 .\qquad\text{(3.2)}
 ```
 
 So $`b_{ij}x_i+b_{ji}x_j`$ is the orthogonal projection $`P_{ij}u`$ of $`u`$ to $`\mathrm{span}(x_i,x_j)`$. We have $`b_{ij}+c_{ij}b_{ji}=a_i`$, hence $`0\lt b_{ij}\lt a_i`$.
@@ -53,7 +53,7 @@ So $`b_{ij}x_i+b_{ji}x_j`$ is the orthogonal projection $`P_{ij}u`$ of $`u`$ to 
 * If the pair is free, then the minimum is at $`p=b_{ij}`$, $`q=b_{ji}`$, and
 
 ```math
-L_{ij}=|P_{ij}u|^2=t_j+\frac{(a_i-c_{ij}a_j)^2}{1-c_{ij}^2},\qquad H_{ij}=\frac{c_{ij}\bigl(2a_ia_j-c_{ij}(t_i+t_j)\bigr)}{1-c_{ij}^2}\gt 0 . \tag{3.3}
+L_{ij}=|P_{ij}u|^2=t_j+\frac{(a_i-c_{ij}a_j)^2}{1-c_{ij}^2},\qquad H_{ij}=\frac{c_{ij}\bigl(2a_ia_j-c_{ij}(t_i+t_j)\bigr)}{1-c_{ij}^2}\gt 0 .\qquad\text{(3.3)}
 ```
 
 In all cases $`0\le H_{ij}\le\min(t_i,t_j)`$, and there is a minimizer with $`0\le p\le a_i`$, $`0\le q\le a_j`$.
@@ -87,7 +87,7 @@ For Theorem 3 it remains to prove Theorem 3.1.
 Sets of lines are sets of indices; equal lines are allowed. We write $`S+c`$ and $`S-c`$ for $`S\cup\lbrace c\rbrace`$ and $`S\setminus\lbrace c\rbrace`$. For a set $`S`$ of lines let
 
 ```math
-L_S=\max_{b_i\ge 0}\Bigl[2\sum_{i\in S}a_ib_i-\sum_{i\in S}b_i^2-2\sum_{i\lt j,\ i,j\in S}c_{ij}^+b_ib_j\Bigr],\qquad E_S=L_S-F_1(S). \tag{3.4}
+L_S=\max_{b_i\ge 0}\Bigl[2\sum_{i\in S}a_ib_i-\sum_{i\in S}b_i^2-2\sum_{i\lt j,\ i,j\in S}c_{ij}^+b_ib_j\Bigr],\qquad E_S=L_S-F_1(S).\qquad\text{(3.4)}
 ```
 
 We call $`L_S`$ the *cone value* of $`S`$. For fixed other coefficients the best $`b_i`$ is $`(a_i-\sum_jc_{ij}^+b_j)^+`$. So there is a maximizer with $`0\le b_i\le a_i`$. Further:
@@ -99,7 +99,7 @@ We call $`L_S`$ the *cone value* of $`S`$. For fixed other coefficients the best
 **Lemma 3.3 (one more line).** Let $`S`$ be a set of lines and $`c`$ a further line. Then
 
 ```math
-L_{S+c}\ \ge\ L_S+t_c-\sum_{r\in S}H_{rc},\qquad\text{that is}\qquad E_{S+c}\ge E_S . \tag{3.5}
+L_{S+c}\ \ge\ L_S+t_c-\sum_{r\in S}H_{rc},\qquad\text{that is}\qquad E_{S+c}\ge E_S .\qquad\text{(3.5)}
 ```
 
 Hence $`E_S\ge 0`$ for all $`S`$, that is, $`F_1(S)\le L_S\le|u|^2`$.
@@ -123,7 +123,7 @@ So $`F_1(S)\le 2\sum a_ib_i-\sum b_i^2-2\sum c_{ij}^+b_ib_j\le L_S\le|u|^2`$. In
 Let $`R`$ be a set of lines none of which covers another one. A *family* for $`R`$ is a list $`S_1,\dots,S_m`$ ($`m\ge 1`$) of subsets of $`R`$, called *cells*. The family is *good* if
 
 ```math
-F_2(R)\ \le\ \sum_{k=1}^mL_{S_k}+(3-m)|u|^2 . \tag{3.6}
+F_2(R)\ \le\ \sum_{k=1}^mL_{S_k}+(3-m)|u|^2 .\qquad\text{(3.6)}
 ```
 
 As $`L_S\le|u|^2`$, a good family gives $`F_2(R)\le 3|u|^2`$. It also leaves room for covered lines and for further lines, as the next two lemmas show.
@@ -171,7 +171,7 @@ F_2(R)=\sum_{j=1}^mF_1(R\setminus K_j)-(m-3)F_1(R)+\sum_{\text{pairs inside clas
 So the family of the cells is good if and only if
 
 ```math
-\sum_{j=1}^mE_{R\setminus K_j}\ \ge\ (m-3)\bigl(|u|^2-F_1(R)\bigr)+\sum_{\text{pairs inside classes}}H . \tag{3.7}
+\sum_{j=1}^mE_{R\setminus K_j}\ \ge\ (m-3)\bigl(|u|^2-F_1(R)\bigr)+\sum_{\text{pairs inside classes}}H .\qquad\text{(3.7)}
 ```
 
 *Proof.* A line is in $`m-1`$ cells, and $`m-1-(m-3)=2`$. A pair from different classes is in $`m-2`$ cells, and $`m-2-(m-3)=1`$. A pair inside a class is in $`m-1`$ cells, which gives $`-2H+H=-H`$. Now insert $`F_1=L_S-E_S`$. ∎
@@ -221,7 +221,7 @@ Let $`v\perp u`$ be a unit vector and $`s\gt 0`$ small. Add the inequality $`F_2
 In this case let $`c`$ be the covered line, $`p`$ its parent and $`Q`$ the set of the five other roots. Let $`A_k(g)`$ be the average of $`F_1(S+g)`$ over all $`S\subset Q`$ with $`|S|=k`$. Then
 
 ```math
-F_2(V)=\tfrac14F_2(V-c)+\tfrac1{10}\sum_{j\in Q}F_2(V-j)+\tfrac14\bigl[A_3(p)+A_4(p)+A_3(c)+A_4(c)\bigr]-\tfrac14\sum_{j\in Q}H_{cj} . \tag{3.8}
+F_2(V)=\tfrac14F_2(V-c)+\tfrac1{10}\sum_{j\in Q}F_2(V-j)+\tfrac14\bigl[A_3(p)+A_4(p)+A_3(c)+A_4(c)\bigr]-\tfrac14\sum_{j\in Q}H_{cj} .\qquad\text{(3.8)}
 ```
 
 To check this, compare coefficients; $`j,k`$ denote lines of $`Q`$. For $`t_p`$: $`\frac24+\frac{10}{10}+\frac24=2`$. For $`t_j`$: $`\frac24+\frac{4\cdot 2}{10}+\frac14\cdot 2\cdot(\frac35+\frac45)=2`$. For $`-H_{pj}`$: $`\frac14+\frac4{10}+\frac14(\frac35+\frac45)=1`$. For $`-H_{cj}`$: $`\frac4{10}+\frac14(\frac35+\frac45)+\frac14=1`$. For $`-H_{jk}`$: $`\frac14+\frac3{10}+\frac14\cdot 2\cdot(\frac3{10}+\frac35)=1`$. For $`t_c`$ and $`H_{pc}`$ we use $`H_{pc}=t_c`$: the left side has $`2t_c-H_{pc}=t_c`$, the right side has $`(\frac{10}{10}+\frac24)t_c-\frac5{10}H_{pc}=t_c`$.
@@ -243,7 +243,7 @@ By the choice of $`n`$ and by Lemma 3.3 the right side is at most $`\frac34+\fra
 **Pivot notation.** Let $`p,r`$ be a free pair. Put
 
 ```math
-X^p_r=\frac{c_{pr}b_{rp}}{a_p},\qquad Y^p_r=t_pX^p_r=c_{pr}a_pb_{rp} . \tag{3.9}
+X^p_r=\frac{c_{pr}b_{rp}}{a_p},\qquad Y^p_r=t_pX^p_r=c_{pr}a_pb_{rp} .\qquad\text{(3.9)}
 ```
 
 As $`c_{pr}b_{rp}=a_p-b_{pr}`$, we have $`0\lt X^p_r\lt 1`$. For a set $`T`$ of lines that form free pairs with $`p`$ the *X-sum* of $`T`$ at $`p`$ is $`\sum_{r\in T}X^p_r`$. We say that $`p`$ *beats* $`\lbrace r,s\rbrace`$ if $`c_{rs}\le c_{pr}c_{ps}`$. This means that the projections of $`x_r`$ and $`x_s`$ to the space orthogonal to $`x_p`$ are not acute.
@@ -251,7 +251,7 @@ As $`c_{pr}b_{rp}=a_p-b_{pr}`$, we have $`0\lt X^p_r\lt 1`$. For a set $`T`$ of 
 If $`p`$ is fixed as the pivot, we scale $`u`$ such that $`a_p=1`$. This is allowed, because all our inequalities are homogeneous of degree $`2`$ in $`u`$. We then write $`c_r=c_{pr}`$, $`q_r=c_r^2`$, $`B_r=b_{rp}`$, $`X_r=X^p_r=c_rB_r`$. From (3.2) and (3.3):
 
 ```math
-a_r=c_r+(1-q_r)B_r,\quad c_ra_r=1-(1-q_r)(1-X_r),\quad t_r-H_{pr}=(1-q_r)B_r^2,\quad H_{pr}=1-(1-q_r)(1-X_r)^2 . \tag{3.10}
+a_r=c_r+(1-q_r)B_r,\quad c_ra_r=1-(1-q_r)(1-X_r),\quad t_r-H_{pr}=(1-q_r)B_r^2,\quad H_{pr}=1-(1-q_r)(1-X_r)^2 .\qquad\text{(3.10)}
 ```
 
 **Projection along the pivot.** Let $`T`$ be a set of lines without $`p`$ such that all pairs of $`T+p`$ are free. Let $`x_r'=(x_r-c_rx_p)/\sqrt{1-q_r}`$ be the projected lines and $`u'=u-x_p`$ the projected vector. A prime marks the quantities of the projected set. So
@@ -269,13 +269,13 @@ G(b)=\sum_{r\in T}(1-q_r)(2B_rb_r-b_r^2)-2\sum_{r\lt s}(c_{rs}-c_rc_s)b_rb_s .
 This is $`2u'\cdot y'-|y'|^2`$ for the projection $`y'`$ of $`y=\sum b_rx_r`$. If $`y=\beta x_p+\sum b_rx_r`$, then $`2u\cdot y-|y|^2=1-(1-\beta-\sum c_rb_r)^2+G(b)`$. All products in $`T+p`$ are positive, so the maximum over $`\beta\ge 0`$ and $`b\ge 0`$ is
 
 ```math
-L_{T+p}=\max_{b\ge 0}\Bigl[1+G(b)-\Bigl(\bigl(\textstyle\sum c_rb_r-1\bigr)^+\Bigr)^2\Bigr] . \tag{3.11}
+L_{T+p}=\max_{b\ge 0}\Bigl[1+G(b)-\Bigl(\bigl(\textstyle\sum c_rb_r-1\bigr)^+\Bigr)^2\Bigr] .\qquad\text{(3.11)}
 ```
 
 Further $`F_1(T+p)=1+\sum_{r}(t_r-H_{pr})-\sum_{r\lt s}H_{rs}`$, that is,
 
 ```math
-F_1(T+p)=1+F_1'(T)-\sum_{r\lt s}K_{rs} . \tag{3.12}
+F_1(T+p)=1+F_1'(T)-\sum_{r\lt s}K_{rs} .\qquad\text{(3.12)}
 ```
 
 **Lemma 3.12.** Let $`p,r,s`$ be pairwise free. Let $`h_{rs}`$ be the pair cost (3.1) of $`a_r,a_s`$ with the product $`c_{pr}c_{ps}`$ in place of $`c_{rs}`$.
@@ -334,7 +334,7 @@ E_{pqr}+E_{pqs}\ \ge\ H_{pq} .
 *Proof.* Scale $`a_p=1`$, and put $`k_i=1-X_i`$. By (3.10) $`c_ia_i=X_i+q_ik_i\ge X_i`$ and $`1-H_{pi}=(1-q_i)k_i^2\le k_i^2`$. For every $`i,j`$ we have $`L_{pij}\ge L_{ij}`$, so
 
 ```math
-E_{pij}\ge L_{ij}-F_1(\lbrace p,i,j\rbrace)=H_{pi}+H_{pj}-1 .\tag{3.13}
+E_{pij}\ge L_{ij}-F_1(\lbrace p,i,j\rbrace)=H_{pi}+H_{pj}-1 .\qquad\text{(3.13)}
 ```
 
 *Both X-sums with $`q`$ are $`\gt 1`$.* By (3.13) it is enough that $`H_{pq}+H_{pr}+H_{ps}\ge 2`$, that is $`\sum(1-H_{pi})\le 1`$. This sum is at most $`k_q^2+k_r^2+k_s^2`$ with $`k_i\ge 0`$ and $`k_i+k_j\lt 1`$ for all pairs. Let $`k_1`$ be the largest of the three numbers. If $`k_1\le\frac12`$, the sum is at most $`\frac34`$. If $`k_1\gt\frac12`$, it is at most $`k_1^2+2(1-k_1)^2\le 1`$.
@@ -384,13 +384,13 @@ $`P`$ and $`H_{pq}`$ do not depend on $`z`$, and $`S=K+(1-K)z`$. So $`D`$ is con
 * the six partitions $`\lbrace k,l\rbrace,\lbrace i\rbrace,\lbrace j\rbrace`$ ("$`k,l`$ merged"); by (3.7) this partition is good if and only if
 
 ```math
-E_{ikl}+E_{jkl}\ \ge\ H_{kl} ; \tag{3.14}
+E_{ikl}+E_{jkl}\ \ge\ H_{kl} ;\qquad\text{(3.14)}
 ```
 
 * the partition into four single lines ("singles"); it is good if and only if
 
 ```math
-\sum_{r\in Q}E_{Q-r}\ \ge\ |u|^2-F_1(Q) . \tag{3.15}
+\sum_{r\in Q}E_{Q-r}\ \ge\ |u|^2-F_1(Q) .\qquad\text{(3.15)}
 ```
 
 Here $`\mathbb R^4`$ may be replaced by any space of smaller dimension, because this is a subspace.

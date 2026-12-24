@@ -103,7 +103,7 @@ O(P,S)=(1+\eta)\min(P,S,1-P,1-S)-\frac\eta2\sin\pi P\sin\pi S .
 All these functions are symmetric and continuous on $`[0,1]^2`$. Moreover
 
 ```math
-O(0,S)=A_2(0,S)=A_3(0,S)=M(0,S)=0,\qquad O(1,S)=A_3(1,S)=0. \tag{1.1}
+O(0,S)=A_2(0,S)=A_3(0,S)=M(0,S)=0,\qquad O(1,S)=A_3(1,S)=0.\qquad\text{(1.1)}
 ```
 
 ## 1.4 The constants
@@ -136,7 +136,7 @@ E(1,S)=\frac\eta4g_0(S)+\frac{1+\eta}2(2S-1)+\frac\eta2\cos\pi S .
 Compare the coefficients of $`1`$, $`l_c(S)`$ and $`\cos\pi S-1`$ in (E3). The constant term is $`-\frac{1+\eta}2+\frac\eta2+\frac12=0`$. So (E3) is equivalent to
 
 ```math
-(N_2\ e(1))_c+(N_M\ l(1))_c=\frac{3+3\eta-m}2\quad(c=0,1,2),\qquad (N_2\ e(1))_3=\frac{3\eta}4+\frac{1-m}4 .\tag{1.2}
+(N_2\ e(1))_c+(N_M\ l(1))_c=\frac{3+3\eta-m}2\quad(c=0,1,2),\qquad (N_2\ e(1))_3=\frac{3\eta}4+\frac{1-m}4 .\qquad\text{(1.2)}
 ```
 
 (E5) is the case $`c=0`$ of (1.2). So (E5) follows from (E3). We list it because we use it by itself.
@@ -212,7 +212,7 @@ and $`C_0+C_2+\beta M=c_d+E`$, $`C_1+C_3=O`$. The second statement follows from 
 **The dimension does not occur in $`G`$.** Three lines and their projections span at most three dimensions. So $`G`$ is a function of the triple of lines alone, and it depends only on $`\eta,m,N_2,N_3,N_M,t_2,t_3,t_M`$. By Lemma 1.2 (ii),
 
 ```math
-G_{X(d)}=t\ G_{X4}+(1-t)\ G_{X8}\quad(4\le d\le8),\qquad G_{X(d)}=t\ G_{Y8}+(1-t)\ G_{Y52}\quad(8\le d\le52). \tag{1.3}
+G_{X(d)}=t\ G_{X4}+(1-t)\ G_{X8}\quad(4\le d\le8),\qquad G_{X(d)}=t\ G_{Y8}+(1-t)\ G_{Y52}\quad(8\le d\le52).\qquad\text{(1.3)}
 ```
 
 ## 1.6 Positivity: condition (P)
@@ -232,17 +232,17 @@ by $`(M_{d-1})`$, because $`\beta=1-\frac1{d-1}`$ and $`\kappa=1-\psi'`$ for the
 **The four kernels in a common form.** From $`\min(P,S,1-P,1-S)=\sum_c\min(w_c(P),w_c(S))`$ we get
 
 ```math
-\min(P,S,1-P,1-S)=\sum_c\Big(b_c(P,S)+\frac{w_c(P)w_c(S)}{L_c}\Big). \tag{1.4}
+\min(P,S,1-P,1-S)=\sum_c\Big(b_c(P,S)+\frac{w_c(P)w_c(S)}{L_c}\Big).\qquad\text{(1.4)}
 ```
 
 For $`r\in[0,\frac12]`$ let $`\chi_r(s)=\frac12\big(1[s \gt r]+1[s \gt 1-r]\big)`$. Then
 
 ```math
-4\int_{h_c}^{h_{c+1}}\chi_r(P)\ \chi_r(S)\ dr=\frac{l_c(P)\ l_c(S)}{L_c}+\varepsilon(P,S)\ b_c(P,S), \tag{1.5}
+4\int_{h_c}^{h_{c+1}}\chi_r(P)\ \chi_r(S)\ dr=\frac{l_c(P)\ l_c(S)}{L_c}+\varepsilon(P,S)\ b_c(P,S),\qquad\text{(1.5)}
 ```
 
 ```math
-|1-P-S|-|P-S|=1-2\sum_cl_c(P)-2\sum_cl_c(S)+2\sum_c\Big(\frac{l_c(P)l_c(S)}{L_c}+\varepsilon(P,S)\ b_c(P,S)\Big). \tag{1.6}
+|1-P-S|-|P-S|=1-2\sum_cl_c(P)-2\sum_cl_c(S)+2\sum_c\Big(\frac{l_c(P)l_c(S)}{L_c}+\varepsilon(P,S)\ b_c(P,S)\Big).\qquad\text{(1.6)}
 ```
 
 *Proof of (1.5).* Let $`u(s)`$ be the length of $`[0,s]`$ in the cell $`c`$ and $`u^{\ast}(s)`$ the length of $`[0,s]`$ in the mirror cell, so $`l_c=u+u^{\ast}`$ and $`w_c=u-u^{\ast}`$. Write $`L=L_c`$ and let $`P\le S`$. If $`S\le\frac12`$, then $`u^{\ast}=0`$ and both sides are $`\min(u(P),u(S))`$. If $`P\le\frac12 \lt S`$, then $`u(S)=L`$, the left side is $`u(P)+\max(0,u(P)+u^{\ast}(S)-L)`$, and the right side is $`\frac{u(P)(L+u^{\ast}(S))}L-\min(u(P),L-u^{\ast}(S))+\frac{u(P)(L-u^{\ast}(S))}L=2u(P)-\min(u(P),L-u^{\ast}(S))`$, which is the same. If $`\frac12 \lt P`$, write $`p=u^{\ast}(P)`$, $`s=u^{\ast}(S)`$. The left side is $`L+p+s+\min(p,s)`$. The right side is $`\frac{(L+p)(L+s)}L+\min(L-p,L-s)-\frac{(L-p)(L-s)}L=2(p+s)+L-\max(p,s)`$, which is the same.
@@ -402,7 +402,7 @@ E-O=\frac\eta4(g_0(P)+g_0(S))+\frac{1+\eta}2(2|1-P-S|-1)-\frac\eta2\cos\pi(P+S).
 *Type $`\sigma=1`$, $`C'=C`$.* The terms with $`g_0`$ give $`\frac\eta2(\cos\pi A+\cos\pi B+\cos\pi C)+\eta(A+B+C)-\frac{3\eta}2`$. With $`|1-A-B|=1-A-B+2(A+B-1)_+`$ the terms with $`\frac{1+\eta}2`$ give $`(1+\eta)\left(\frac32-2C+2(A+B-1)_+\right)`$. So the part of $`G_0`$ without cosines is $`(1+\eta)\left(D+2(A+B-1)_+\right)`$. Since $`C\le1`$, $`(A+B-1)_+\le D`$. The cosines give
 
 ```math
-\frac\eta2\big[\cos\pi A+\cos\pi B+\cos\pi C-\cos\pi(A+B)-\cos\pi(C-A)-\cos\pi(C-B)\big]. \tag{1.7}
+\frac\eta2\big[\cos\pi A+\cos\pi B+\cos\pi C-\cos\pi(A+B)-\cos\pi(C-A)-\cos\pi(C-B)\big].\qquad\text{(1.7)}
 ```
 
 Here $`C-B=A-D`$, $`C-A=B-D`$, $`A+B=C+D`$, and $`\cos\pi A-\cos\pi(A-D)=-2\sin\frac{\pi D}2\sin\pi(A-\frac D2)`$, and in the same way for the other two pairs. This is the second term of the lemma.
@@ -504,7 +504,7 @@ So $`G=G_s+T`$ with $`T=2\mu x_0k_1`$, and $`G_s(A,b)`$ is analytic on $`[0,\fra
 *First way.* From $`G_s(0,b)=0`$ we get, for every $`b`$ where $`\mu`$ is differentiable,
 
 ```math
-\partial_bG(A,b)=A\Big[\frac1A\int_0^A\partial_A\partial_bG_s(A',b)\ dA'+\partial_b\frac{T(A,b)}A\Big]. \tag{1.8}
+\partial_bG(A,b)=A\Big[\frac1A\int_0^A\partial_A\partial_bG_s(A',b)\ dA'+\partial_b\frac{T(A,b)}A\Big].\qquad\text{(1.8)}
 ```
 
 The program shows that the bracket is negative (**boxes**). It divides $`[0,\frac1{16}]^2`$ into $`32\times32`$ cells. Fix a strip in $`b`$, and let $`H_i`$ be an upper bound of $`\partial_A\partial_bG_s`$ on the $`i`$-th cell of the strip. If $`A`$ is in the $`i`$-th cell, the mean of the step function $`H`$ over $`[0,A]`$ is monotone in $`A`$ on this cell. So it is at most the larger one of $`\frac1{i-1}\sum_{j \lt i}H_j`$ and $`\frac1i\sum_{j\le i}H_j`$. Add an upper bound of $`\partial_b(T/A)`$. Since $`G(A,0)=0`$ and $`G`$ is Lipschitz in $`b`$, we get $`G(A,b) \lt 0`$ for $`b \gt 0`$.
@@ -516,7 +516,7 @@ The program shows that the bracket is negative (**boxes**). It divides $`[0,\fra
 Let $`\frac1{32}\le A\le1-\frac{a_0}2`$. Write $`g=1-C'=tb`$ with $`t\in[0,1]`$. For fixed type $`\sigma`$ the triple is given by $`(A,b,t)`$. With radians $`\bar a=\frac\pi2A`$, $`\bar b=\frac\pi2b`$, $`\bar g=\frac\pi2g`$ (now $`\bar b`$ belongs to $`b=1-B`$) the cosines of $`\psi`$ in $`k_z,k_x,k_y`$ are
 
 ```math
-\frac{\sigma\sin\bar g-\cos\bar a\sin\bar b}{\sin\bar a\cos\bar b},\qquad \frac{\sigma\sin\bar b-\cos\bar a\sin\bar g}{\sin\bar a\cos\bar g},\qquad \frac{\sigma\cos\bar a-\sin\bar b\sin\bar g}{\cos\bar b\cos\bar g}. \tag{1.9}
+\frac{\sigma\sin\bar g-\cos\bar a\sin\bar b}{\sin\bar a\cos\bar b},\qquad \frac{\sigma\sin\bar b-\cos\bar a\sin\bar g}{\sin\bar a\cos\bar g},\qquad \frac{\sigma\cos\bar a-\sin\bar b\sin\bar g}{\cos\bar b\cos\bar g}.\qquad\text{(1.9)}
 ```
 
 *Proof.* The scalar products of the vectors of section 1.7 are $`\langle x,z\rangle=\cos\bar a`$, $`\langle y,z\rangle=\sin\bar b`$, $`\langle x,y\rangle=\sigma\sin\bar g`$. At $`x`$ and at $`y`$ one vector changes its sign if $`\sigma=-1`$. ∎
@@ -596,7 +596,7 @@ In branch 1 this is negative by Claim 1.21. Branch 2 is needed only for $`\cos\p
 *Mean value step.* On each box the formula for $`R`$ (or $`\hat R`$) is a continuous function, also at points of the box that do not belong to the domain. There a pair $`(P,S)`$ with $`P \gt S`$ or $`S \gt 1`$ can occur. For it the programs use the formulas with $`\min(P,1-S)`$ in place of $`\min(P,S,1-P,1-S)`$, with $`b_c`$ formed from $`\min(P,1-S)`$ in the same way, and with $`\varepsilon=-1`$ exactly if $`P\le\frac12\le S`$. This is continuous, because $`b_c=0`$ for $`P=\frac12\le S`$ and for $`S=\frac12\ge P`$. At $`C=1`$ the formulas of the two types agree. The case $`S \gt 1`$ occurs only in the second program, which uses the formula of one type on the whole box. There the cell next to $`1`$ is continued linearly, $`w_0(S)=1-S`$ and $`l_0(S)=2L_0-(1-S)`$. In the first program $`S=C'\le1`$ always. Let $`p_0`$ be the center of the box, $`\ell_i`$ the half widths and $`p`$ a point of the domain in the box. Along the segment from $`p_0`$ to $`p`$ the function is continuous and has a right derivative everywhere, and this derivative is $`\sum_id_i(p-p_0)_i`$ with numbers $`d_i`$ in the computed intervals $`\Delta_i`$. (This is proved by induction over the operations. For $`\min(u,v)`$ the right derivative is that of $`u`$ or that of $`v`$.) So
 
 ```math
-R(p)\le R(p_0)+\sum_i\max|\Delta_i|\ \ell_i . \tag{1.10}
+R(p)\le R(p_0)+\sum_i\max|\Delta_i|\ \ell_i .\qquad\text{(1.10)}
 ```
 
 The same holds with $`\hat R`$ in place of $`R`$ on the right side, because $`R\le\hat R`$. The program uses (1.10) also to sharpen the enclosures of five intermediate quantities, for example of $`C`$. If an interval $`\Delta_i`$ is not finite, (1.10) is not used. An operation that is not defined on the whole box gives an infinite interval or "not a number", and neither of them leads to acceptance.
@@ -661,7 +661,7 @@ Let $`4\le d\le52`$ and suppose that $`(M_{d-1})`$ holds. For $`d=4`$ this is $`
 **Remark 1.1 (strictness).** For a triple that is neither coplanar nor of the form "one line orthogonal to the other two", both ends in (1.3) are negative. So
 
 ```math
-F(x,y,z) \lt 3\left(1-\frac1d\right)\quad\text{for all these triples and all }4\le d\le52. \tag{1.11}
+F(x,y,z) \lt 3\left(1-\frac1d\right)\quad\text{for all these triples and all }4\le d\le52.\qquad\text{(1.11)}
 ```
 
 **Remark 1.2 (what is used in $`\mathbb R^3`$).** Only the inequality $`(M_3)`$ is used, not its cases of equality. It is enough to know it for $`N`$ lines and all $`N`$ that are divisible by $`3`$, because the uniform measures on such sets are weakly dense in the probability measures and $`\kappa`$ is continuous.
@@ -703,7 +703,7 @@ Let $`V=(x_1,\dots,x_N)`$ and let $`\mu`$ be the uniform measure on $`V`$, with 
 So $`(M_d)`$ says
 
 ```math
-\kappa(V)\ \ge\ \frac{N^2}{2d}-\frac N2\qquad\text{for all }N. \tag{1.12}
+\kappa(V)\ \ge\ \frac{N^2}{2d}-\frac N2\qquad\text{for all }N.\qquad\text{(1.12)}
 ```
 
 If $`N=dk`$, the right side is $`\frac{dk(k-1)}2=T_d(N)`$. The case of equality is (b) for this $`\mu`$. If $`N=dk+r`$ with $`0 \lt r \lt d`$, the right side of (1.12) is smaller than $`T_d(N)`$ by $`\frac{r(d-r)}{2d}`$. ∎

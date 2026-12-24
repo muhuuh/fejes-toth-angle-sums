@@ -22,7 +22,7 @@ With $`c_d(N)=\frac\pi2 e_d(N)`$ the conjecture $`(C_{d,N})`$ says $`S(X)\le c_d
 (I1) for the uniform measure on $`X`$ says
 
 ```math
-S(X)\le\frac\pi2\Big(1-\frac1d\Big)\frac{N^2}2\qquad\text{for every }N. \tag{2.0}
+S(X)\le\frac\pi2\Big(1-\frac1d\Big)\frac{N^2}2\qquad\text{for every }N.\qquad\text{(2.0)}
 ```
 
 $`C`$ and $`c`$ are positive constants that may change from line to line.
@@ -48,7 +48,7 @@ Step from $`d-1`$ to $`d`$, $`d\ge4`$: let $`r=(v_{d-1}^2+v_d^2)^{1/2}`$. The ca
 *Two planes with exactly one common axis* $`e_i`$: let $`p,p'\in[0,\pi/2]`$ be the angles of $`x,y`$ from $`e_i`$. The line $`x`$ has color $`i`$ with probability $`1-2p/\pi`$, the line $`y`$ with probability $`1-2p'/\pi`$, and these events are independent. No other color is common to both. So $`\frac\pi2P(\text{different})=p+p'-\frac2\pi pp'`$. On the other hand $`f(x,y)=\arccos(\cos p\cos p')`$. We claim
 
 ```math
-\arccos(\cos p\cos p')\le p+p'-\frac2\pi pp'\qquad(p,p'\in[0,\pi/2]). \tag{2.1}
+\arccos(\cos p\cos p')\le p+p'-\frac2\pi pp'\qquad(p,p'\in[0,\pi/2]).\qquad\text{(2.1)}
 ```
 
 The left side is convex in $`p`$: for $`0 \lt p' \lt \pi/2`$ its derivative is $`\cos p'\sin p\ (\sin^2p'+\cos^2p'\sin^2p)^{-1/2}`$, which increases with $`\sin p`$, and for $`p'\in\lbrace0,\pi/2\rbrace`$ the left side is linear in $`p`$. The right side is linear in $`p`$. Both sides are $`p'`$ at $`p=0`$ and $`\pi/2`$ at $`p=\pi/2`$. This proves (2.1).
@@ -66,7 +66,7 @@ Suppose that the theorem fails for $`d`$. Then there are infinitely many $`N`$ w
 **Every line has a large sum.** For $`x\in X`$ let $`U(x)`$ be the sum of $`f(x,\cdot)`$ over the other lines. By (2.0) for $`N-1`$ lines,
 
 ```math
-U(x)=S(X)-S(X\setminus x)\ge\frac\pi2\Big(1-\frac1d\Big)N-C\qquad\text{for every }x\in X. \tag{2.2}
+U(x)=S(X)-S(X\setminus x)\ge\frac\pi2\Big(1-\frac1d\Big)N-C\qquad\text{for every }x\in X.\qquad\text{(2.2)}
 ```
 
 **The limit measure.** Let $`\mu_N`$ be the uniform measure on $`X_N`$. For a subsequence $`\mu_N\to\nu`$ weakly, and $`\int\int f\ d\nu\ d\nu=\lim 2S(X_N)/N^2=\frac\pi2(1-\frac1d)`$. So the mean of $`\kappa`$ for $`\nu`$ is $`1/d`$, and (I2) applies. Call a measure on the lines of a plane a *cross* if it is $`\frac12(\delta_u+\delta_{u^\perp})`$. If the normalized restriction of $`\nu`$ to a plane is a cross, we replace this plane by the two lines $`u,u^\perp`$. So
@@ -137,7 +137,7 @@ x\cdot z=(1-|g_z|^2)^{1/2}\sum_jh_x^j(\hat z\cdot e_j)+(\text{terms with }g_z,\t
 we get $`\frac12|h_x^i|\le|x\cdot z|+Cc'|h_x^W|+|g_z|`$. Take the mean over $`z`$ and sum over $`i`$: $`|h_x^W|\le\frac CN(w_x+\sum_z|g_z|)+Cc'|h_x^W|`$. For small $`c'`$ the last term is absorbed. Sum over $`x`$. Altogether
 
 ```math
-N\Big(\sum_{s}\sum_{x\in\mathcal X_s}|h_x|+\sum_{z\in\mathcal Z}|g_z|\Big)\le C\ T. \tag{2.3}
+N\Big(\sum_{s}\sum_{x\in\mathcal X_s}|h_x|+\sum_{z\in\mathcal Z}|g_z|\Big)\le C\ T.\qquad\text{(2.3)}
 ```
 
 ($`T=0`$ is allowed.)
@@ -165,7 +165,7 @@ Let $`Z_i`$ be the set of the $`z\in\mathcal Z`$ with $`\hat z`$ within $`2\delt
 Use the first bounds in (i), (ii) for the pairs in one arc, for the separated pairs with $`f_2 \lt \delta'`$, for the pairs in one $`Z_i`$ and for the remaining pairs in $`O`$. Use the second bounds for all other pairs in one group. By (2.3) the pairs in $`O`$ cost at most $`C|O|\sum|g|=o(1)T`$, and
 
 ```math
-S(X)\le\frac\pi2\cdot n_{\mathrm{diff}}+\sum_s\sum_{\text{pairs in }\mathcal X_s}f_2+\sum_{\text{pairs in }\mathcal Z}f(\hat z,\hat z')+H-T+\mathrm{Err}, \tag{2.4}
+S(X)\le\frac\pi2\cdot n_{\mathrm{diff}}+\sum_s\sum_{\text{pairs in }\mathcal X_s}f_2+\sum_{\text{pairs in }\mathcal Z}f(\hat z,\hat z')+H-T+\mathrm{Err},\qquad\text{(2.4)}
 ```
 
 where $`n_{\mathrm{diff}}`$ is the number of pairs from different groups, $`\mathrm{Err}\le C(\varepsilon+\varepsilon/\delta'+\eta+o(1))T`$, and $`H=\sum_s\sum_J\sum_{\text{pairs in }J}|h-h'|+\sum_i\sum_{\text{pairs in }Z_i}|g-g'|`$. By the triangle inequality
@@ -215,7 +215,7 @@ T_{si}+C(\delta+\delta'+\varepsilon)T\ \ge\ (1+c_0)(1-C\delta-o(1))(H^{si}+H^{is
 The sums $`T_{st}`$ ($`s \lt t`$) and $`T_{si}`$ belong to different pairs of lines. So they add up to at most $`T`$, and
 
 ```math
-(1+C(\delta+\delta'+\varepsilon))\ T\ \ge\ (1+c_0)(1-C\delta-o(1))\ H. \tag{2.5}
+(1+C(\delta+\delta'+\varepsilon))\ T\ \ge\ (1+c_0)(1-C\delta-o(1))\ H.\qquad\text{(2.5)}
 ```
 
 **End of the case $`p\ge1`$.** By (2.5), $`H-T\le-c_1T+(C\delta+o(1))T`$ with $`c_1=c_0/(1+c_0) \gt 0`$. Choose $`\delta`$, then $`\eta`$, then $`N`$ large, so that all errors together are at most $`\frac{c_1}2T`$. Then $`H-T+\mathrm{Err}\le0`$. By the planar bound $`\sum_{\text{pairs in }\mathcal X_s}f_2\le\frac\pi2\lfloor b_s^2/4\rfloor`$. Moreover $`\sum_{\text{pairs in }\mathcal Z}f(\hat z,\hat z')\le\frac\pi2e_q(a)`$ (read $`e_1=0`$): this is trivial for $`q\le1`$, it is the planar bound for $`q=2`$, and for $`q\ge3`$ it is Proposition 2.3 in $`W=\mathbb R^q`$ for the $`a`$ lines $`\hat z`$, which fulfill its hypotheses for large $`N`$. So $`S(X)`$ is at most $`\frac\pi2`$ times the number of edges of a complete multipartite graph with $`N`$ vertices and at most $`2p+q=d`$ classes. So $`S(X)\le c_d(N)`$, a contradiction. ∎
@@ -257,7 +257,7 @@ Each small coordinate is at most $`\varepsilon_1`$ in absolute value. Indeed, $`
 For each outcome let $`\ell\ge0`$ be $`e_d(N)`$ minus the number of pairs with different colors, and let $`L=\frac\pi2\mathbb E\ell\ge0`$ ($`\mathbb E`$ is the expectation). Then
 
 ```math
-S(X)=c_d(N)-L-\sum_{\text{pairs}}(\mathrm{law}-f). \tag{2.6}
+S(X)=c_d(N)-L-\sum_{\text{pairs}}(\mathrm{law}-f).\qquad\text{(2.6)}
 ```
 
 So we must show $`L+\sum_{\text{pairs}}(\mathrm{law}-f)\ge0`$.
@@ -269,7 +269,7 @@ So we must show $`L+\sum_{\text{pairs}}(\mathrm{law}-f)\ge0`$.
 *Metric.* In the coordinates $`(a_l)_{l\ne i}`$ of $`C_i`$, with $`s_l=\sin a_l`$, $`c_l=\cos a_l`$ and $`\chi^2=1-\sum s_l^2`$, the element of length on the sphere is $`ds^2=\sum c_l^2da_l^2+\chi^{-2}(\sum s_lc_lda_l)^2`$. The coefficient of $`da_l^2`$ is $`1+s_l^2(\sum_{k\ne l}s_k^2)/\chi^2`$, and that of $`da_lda_k`$ ($`l\ne k`$, each order counted) is $`s_lc_ls_kc_k/\chi^2`$. Let $`\tau(a)`$ be the product of the two largest $`|a_l|`$. Where all $`|a_l|\le\pi/4+\varepsilon`$ and all but one are at most $`C\hat\varepsilon`$, we have $`\chi^2\ge1/3`$ and hence
 
 ```math
-ds^2\le(1+C\tau^2)|da|^2+C\tau\sum_{l\ne k}|da_l||da_k| . \tag{2.7}
+ds^2\le(1+C\tau^2)|da|^2+C\tau\sum_{l\ne k}|da_l||da_k| .\qquad\text{(2.7)}
 ```
 
 ### 2.4.2 Bounds for single pairs
@@ -301,7 +301,7 @@ Then $`\mathrm{law}-f\ge\Phi(u)-C\hat\varepsilon(m(x)+m(x')+\mu)`$ and $`\Phi(u)
 **Two clusters.** Let $`x\in C_1`$, $`y\in C_2`$ (the other cases are the same after renaming), $`p_l=2|x_l|/\pi`$, $`q_l=2|y_l|/\pi`$ for $`l\ge3`$. Then
 
 ```math
-\frac\pi2P(\text{same color})\le\frac2\pi\sum_{l\ge3}|x_ly_l|+\prod_{l\ge3}(1-p_l)(1-q_l)\cdot|x_2+y_1|+C(|x_2|m(x)+|y_1|m(y)). \tag{2.8}
+\frac\pi2P(\text{same color})\le\frac2\pi\sum_{l\ge3}|x_ly_l|+\prod_{l\ge3}(1-p_l)(1-q_l)\cdot|x_2+y_1|+C(|x_2|m(x)+|y_1|m(y)).\qquad\text{(2.8)}
 ```
 
 *Proof.* Both have the color $`l\ge3`$ only if $`t_{1l}`$ turns $`x`$ and $`t_{2l}`$ turns $`y`$, which has probability at most $`p_lq_l`$. There remains the event that both have the color $`1`$ or both have the color $`2`$. Let $`A_x`$ ($`A_y`$) be the event that some $`t_{1l}`$ turns $`x`$ (some $`t_{2l}`$ turns $`y`$), $`l\ge3`$. Outside $`A_x\cup A_y`$ the colors are equal if and only if $`t_{12}`$ turns exactly one of the two lines. The thresholds are independent, so this gives the second term. On $`A_x`$ the line $`x`$ does not have the color $`1`$, so both have the color $`2`$. So $`t_{12}`$ turns $`x`$ and wins against all $`l\ge3`$ that turn $`x`$. So these $`l`$ are small for $`x`$, and the probability is at most $`C|x_2|m(x)`$. On $`A_y`$ in the same way both have the color $`1`$, and the probability is at most $`C|y_1|m(y)`$. ∎
@@ -309,7 +309,7 @@ Then $`\mathrm{law}-f\ge\Phi(u)-C\hat\varepsilon(m(x)+m(x')+\mu)`$ and $`\Phi(u)
 Also
 
 ```math
-x\cdot y=\chi_x\sin y_1+\chi_y\sin x_2+\sum_{l\ge3}\sin x_l\sin y_l, \tag{2.9}
+x\cdot y=\chi_x\sin y_1+\chi_y\sin x_2+\sum_{l\ge3}\sin x_l\sin y_l,\qquad\text{(2.9)}
 ```
 
 ```math
@@ -397,7 +397,7 @@ By (S2) and (S3) **the pairs $`\lbrace i,l\rbrace`$ with $`\Lambda_{il}\ne\delta
 **Step 2: passage to the limit.** Put $`\gamma(x')=(\mathrm{law}-f)(x,x')/\alpha`$ and $`e(y)=(f-\mathrm{law})(x,y)/\alpha`$. By Lemma 2.5 $`\gamma\ge-C\hat\varepsilon(1+m(x')/\alpha)`$, and by Lemma 2.4 $`e\le3(1+m(y)/\alpha)`$. The means of $`m/\alpha`$ tend to $`0`$. As $`\vartheta\to0`$, a uniform random line of $`\mathcal A`$ (of $`\mathcal B_j`$) has scaled coordinates with limit distribution $`P_1`$ ($`P_j`$). By Skorokhod's theorem we may take copies whose scaled coordinates converge almost surely, and for a further subsequence $`m/\alpha\to0`$ almost surely. Fatou's lemma for $`\gamma+C\hat\varepsilon(1+m/\alpha)\ge0`$ and for $`-e+3(1+m/\alpha)\ge0`$ gives
 
 ```math
-\liminf\frac{\mathrm{Gain}-E}{n\alpha}\ \ge\ \int\gamma_{\ast}\ dP_1+\sum_{j\in\mathcal J}\int e_{\ast}^{(j)}\ dP_j, \tag{2.10}
+\liminf\frac{\mathrm{Gain}-E}{n\alpha}\ \ge\ \int\gamma_{\ast}\ dP_1+\sum_{j\in\mathcal J}\int e_{\ast}^{(j)}\ dP_j,\qquad\text{(2.10)}
 ```
 
 where $`\gamma_{\ast}`$ (and $`e_{\ast}^{(j)}`$) at a point is any lower bound for $`\liminf\gamma`$ (for $`\liminf(-e)`$) along lines whose scaled coordinates converge to this point and for which $`m/\alpha\to0`$. The value $`e_{\ast}\ge-3`$ can always be taken. Also $`\limsup E/(n\alpha)\le3(d-2)`$.
@@ -413,7 +413,7 @@ where $`\gamma_{\ast}`$ (and $`e_{\ast}^{(j)}`$) at a point is any lower bound f
 **Step 4: $`B=\infty`$.** Now $`\alpha/b\to0`$. *Upper bound for $`e`$ on the cluster $`j\in\mathcal J`$.* In (2.8), (2.9), with $`2`$ replaced by $`j`$, the line $`x`$ has type $`3`$ and $`|x_l|\le\alpha`$ for $`l\in\mathcal J`$. So
 
 ```math
-e(y)\le\frac1\alpha\Big[\frac2\pi b|y_3|+\Big(1-\frac{2b}\pi\Big)|x_j+y_1|-|x\cdot y|\Big]+o(1)\Big(1+\frac{m(y)}\alpha\Big), \tag{2.11}
+e(y)\le\frac1\alpha\Big[\frac2\pi b|y_3|+\Big(1-\frac{2b}\pi\Big)|x_j+y_1|-|x\cdot y|\Big]+o(1)\Big(1+\frac{m(y)}\alpha\Big),\qquad\text{(2.11)}
 ```
 
 ```math

@@ -17,7 +17,7 @@ In this section $`x,y`$ are two lines, called the *base*, and $`v,l`$ two furthe
 *Proof.* For $`s\in\mathbb R^2`$ let $`W(s)=\max_{b\ge 0}\bigl[2s\cdot b-b_x^2-b_y^2-2c_{xy}b_xb_y\bigr]`$. $`W`$ is convex and continuously differentiable with $`\nabla W=2b\ge 0`$, where $`b`$ is the maximizer. It is piecewise quadratic, and $`\frac12W''`$ is one of four matrices: the inverse of the Gram matrix of $`x,y`$, $`\mathrm{diag}(1,0)`$, $`\mathrm{diag}(0,1)`$, or $`0`$. Let $`s=(a_x,a_y)`$, $`f=(c_{vx},c_{vy})`$, $`g=(c_{lx},c_{ly})`$. For each of the four matrices $`A`$ we have $`f^TAg\ge 0`$; for the first one $`f^TAg=\Phi(x,y)/(1-c_{xy}^2)`$. Along every segment $`\nabla W`$ is continuous and piecewise linear, and on each piece its derivative is given by one of the four matrices $`2A`$. So for $`\xi,\eta\ge 0`$
 
 ```math
-W(s-\xi f-\eta g)-W(s-\xi f)-W(s-\eta g)+W(s)=\int_0^1\int_0^1\xi\eta\ f^TW''(s-\sigma\xi f-\tau\eta g)\ g\ d\sigma d\tau\ \ge 0 . \tag{3.16}
+W(s-\xi f-\eta g)-W(s-\xi f)-W(s-\eta g)+W(s)=\int_0^1\int_0^1\xi\eta\ f^TW''(s-\sigma\xi f-\tau\eta g)\ g\ d\sigma d\tau\ \ge 0 .\qquad\text{(3.16)}
 ```
 
 Put $`D_v(\xi)=2a_v\xi-\xi^2+W(s-\xi f)-W(s)`$ and $`D_l(\eta)=2a_l\eta-\eta^2+W(s-\eta g)-W(s)`$. Then $`L_{vxy}-L_{xy}=\max_{\xi\ge 0}D_v(\xi)`$, and the same for $`l`$. Let $`\bar\xi,\bar\eta`$ be maximizers. As $`D_v'(\xi)\le 2a_v-2\xi`$, we have $`\bar\xi\le a_v`$, and $`\bar\eta\le a_l`$. By (3.16), for all $`\xi,\eta\ge 0`$,
@@ -107,7 +107,7 @@ since $`F_1(A)+E_A=L_A\le|u|^2`$.
 (b) *$`x`$ beats $`\lbrace v,z\rbrace`$ with X-sum $`\le 1`$.* By Lemma 3.12(a)
 
 ```math
-E_{vxz}\ge H_{vz} . \tag{3.17}
+E_{vxz}\ge H_{vz} .\qquad\text{(3.17)}
 ```
 
 Apply Proposition 3.15 to $`l+A`$. If it returns a merged core pair, use (M). If it returns $`\lbrace y,l\rbrace`$, take the partition $`\lbrace v,z\rbrace,\lbrace y,l\rbrace,\lbrace x\rbrace`$: $`E_{lxy}+E_{vxz}+E_{vlyz}\ge H_{vz}+(E_{lxy}+E_{lyz})\ge H_{vz}+H_{ly}`$. Three possible answers are left.
@@ -433,7 +433,7 @@ This is concave in $`\varrho`$. At $`\varrho=1`$ it is $`2-6c\gt 0`$. At $`\varr
 *Proof.* For any three sets $`B_1,B_2,B_3`$ of lines let $`n_i`$ be the number of these sets that contain $`i`$, and $`n_{ij}`$ the number of them that contain both $`i`$ and $`j`$. Counting gives
 
 ```math
-F_2(V)=\sum_{k=1}^3F_1(B_k)+\sum_i(2-n_i)t_i+\sum_{i\lt j}(n_{ij}-1)H_{ij} . \tag{3.19}
+F_2(V)=\sum_{k=1}^3F_1(B_k)+\sum_i(2-n_i)t_i+\sum_{i\lt j}(n_{ij}-1)H_{ij} .\qquad\text{(3.19)}
 ```
 
 Start with $`B_k`$ = the set of all lines that do not have color $`k`$. For some of the pairs $`ij\in M`$ we *move* one of the two lines, say $`i`$: if $`k`$ is the color of the pair, $`i`$ is taken out of the two sets that contain it and put into $`B_k`$ only. After this $`n_i=1`$ for the moved lines and $`n_i=2`$ for the others. A pair in $`M`$ has $`n_{ij}=2`$ if none of its lines is moved, and $`n_{ij}=0`$ if one of them is moved, because $`B_k`$ does not contain the partner. Other pairs of equal color have $`H_{ij}=0`$. A pair of different colors has $`n_{ij}=1`$ if at most one of its lines is moved, and $`n_{ij}=0`$ if both are. So by (3.19) and $`F_1\le 1`$
