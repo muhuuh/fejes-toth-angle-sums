@@ -4,7 +4,7 @@
 
 *This part has two pages, because GitHub cannot display so many formulas on one page. Sections 3.0 to 3.6 are here, [sections 3.7 to 3.14](part3b_nine_to_eleven.md) are on the second page.*
 
-*No gap is known. Everything needed is proved here, except standard facts of linear algebra and calculus, two theorems of graph theory, and the two finite computations of Section 3.9, which a program checks in exact arithmetic. The references are listed in part 0.*
+*Everything needed is proved here, except standard facts of linear algebra and calculus, two theorems of graph theory, and the two finite computations of Section 3.9, which a program checks in exact arithmetic. The references are listed in part 0.*
 
 Notation is that of the whole paper: $`\kappa(x,y)=\frac2\pi\arcsin|x\cdot y|`$ for unit vectors $`x,y`$, $`\kappa(V)=\sum_{i\lt j}\kappa(x_i,x_j)`$ for a list $`V`$ of $`N`$ lines (repetitions allowed), and $`T_d(N)=d\ k(k-1)/2+rk`$ for $`N=dk+r`$, $`0\le r\lt d`$.
 

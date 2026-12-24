@@ -12,7 +12,7 @@
 | Repeat the Lean check (results 4 and 5) | [Results 4 and 5 in Lean](#results-4-and-5-in-lean) |
 | Repeat the computer part of result 1 | [Part 1](#part-1-the-average-angle-in-dimensions-4-to-52), about 4 minutes |
 | Repeat the computer part of result 3 | [Part 3](#part-3-nine-ten-and-eleven-lines-in-dimension-four), about 10 seconds |
-| Know what nobody has checked yet | [What has not been done](#what-has-not-been-done) |
+| See what comes next | [Still to do](#still-to-do) |
 
 ## What you need
 
@@ -65,7 +65,7 @@ To trust this step, compare the functions `row` and `logic` of the program (abou
 
 ## Parts 2 and 4: no computer
 
-`programs4/check4.py` (two minutes) and `programs4/splitting.py` (a few minutes) are numerical tests of the statements in part 4 with controls that must fail. They prove nothing and are not needed for the proof.
+`programs4/check4.py` (two minutes) and `programs4/splitting.py` (a few minutes) are numerical tests of the statements in part 4 with controls that must fail. They are not part of the proof.
 
 ## Results 4 and 5 in Lean
 
@@ -86,8 +86,8 @@ Then read `lean/Statement.lean` (about 140 lines, only definitions and statement
 - [Lean check](https://github.com/muhuuh/fejes-toth-angle-sums/actions/workflows/lean.yml): downloads Mathlib with its prebuilt files on a fresh Linux machine and runs `lean/verify.py`. It runs again whenever the Lean files change.
 - [Program check](https://github.com/muhuuh/fejes-toth-angle-sums/actions/workflows/programs.yml): runs both positivity checks, the first box program for all four sets of constants, the local regions and a sample of the main chart with the second program, and both certificate checkers. This is Linux with clang from Ubuntu, so another compiler and another C library than on our laptop.
 
-## What has not been done
+## Still to do
 
-- Results 1 to 3 are not checked by a proof assistant.
-- No mathematician has read the proofs.
+- A Lean proof of results 1 to 3.
+- A review by a mathematician.
 - The main chart of the second program of part 1 was computed completely once. The published records can be checked for completeness, and a sample can be recomputed in a minute. A complete new run should take a little less than one hour with 8 processes.

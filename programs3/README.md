@@ -10,7 +10,7 @@ The proof is in `part3_nine_to_eleven.md` and `part3b_nine_to_eleven.md`. The pr
 | `certificate_A.json` | yes | five pairwise acute lines, a longest line beats a pair (Proposition 3.21) |
 | `certificate_B.json` | yes | five pairwise acute lines, a longest line beats no pair (Proposition 3.22) |
 | `six_roots.py` | no | cross-check of the list of graphs in Section 3.10 |
-| `second_checker.py` | no | second checker for both certificates, by another author; with `solve` it does not use the refutations in the files |
+| `second_checker.py` | no | second checker for both certificates, written later by another agent; with `solve` it does not use the refutations in the files |
 | `compare_and_damage.py` | no | compares the two checkers name by name, and damages the certificates at random |
 | `test_rows.py` | no | floating-point test of the inequalities on random sets |
 

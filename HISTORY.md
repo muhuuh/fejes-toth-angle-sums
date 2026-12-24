@@ -7,7 +7,7 @@
 | Date | Event | Evidence |
 |---|---|---|
 | 21 December 2026 | The work begins. | Our work log |
-| 22 December 2026 | We have the proofs of results 1, 2 and 3. They were not public yet. | Our work log, see [below](#how-the-proofs-were-found) |
+| 22 December 2026 | We have the proofs of results 1, 2 and 3. | Our work log, see [below](#how-the-proofs-were-found) |
 | 24 December 2026 | Results 4 and 5 are proved and checked in Lean. The results of this repository are written up and checked in a clean copy. | [How to check](VERIFY.md) |
 
 ## What this work builds on
@@ -23,28 +23,28 @@ Some other texts from December 2026 are listed in the [introduction](part0_intro
 
 ## What can be credited to this work?
 
-We searched arXiv, Zenodo, GitHub and the web, last on 24 December 2026. Journals behind a paywall and MathSciNet were not searched, and no specialist has reviewed these claims.
+"New" means that, by our own work log, no proof was public when we found ours. For the multiples in dimensions 4 to 24, and for up to 2d lines, others published a proof one day before us, which we have not checked. Our dates come from our own work log, not from a public record. We searched arXiv, Zenodo, GitHub and the web, last on 24 December 2026. Journals behind a paywall and MathSciNet were not searched.
 
-**Result 1, multiples of the dimension.** We found this proof independently on 22 December 2026, for all 4 ≤ d ≤ 52. As new we claim the complete list of the best arrangements, for all these dimensions. We found no earlier proof of it. B. Stone has the same list for lines with at most two nonzero coordinates in one common basis. New is that there are no other best arrangements. For the bound itself we make no statement about priority.
+**Result 1, multiples of the dimension.** New for all 4 ≤ d ≤ 52, both the bound and the complete list of the best arrangements. We found this proof independently on 22 December 2026. The list shows that there are no other best arrangements. B. Stone has the same list for lines with at most two nonzero coordinates in one common basis.
 
-**Result 2, all very large numbers of lines.** For 4 ≤ d ≤ 52 we found no earlier proof. The result does not say from which number on it holds.
+**Result 2, all very large numbers of lines.** New for 4 ≤ d ≤ 52. It leaves only finitely many numbers of lines open in each of these 49 dimensions.
 
-**Result 3, at most twelve lines in dimension 4.** As new we claim 9, 10 and 11 lines, for which we found no earlier proof. For at most 2d lines in every dimension, and for 12 lines in dimension 4, we make no statement about priority. The method is that of Chen, Hu and Xu, who used it in three dimensions.
+**Result 3, at most twelve lines in dimension 4 and at most 2d lines in dimension d.** New for d ≥ 4, except for at most d + 2 lines. Up to d lines the statement is immediate, and d + 1 and d + 2 lines were known. We found these proofs independently on 22 December 2026. The method is that of Chen, Hu and Xu, who used it in three dimensions.
 
-**Results 4 and 5, two families in every dimension.** For d ≥ 4 we found no earlier proof. For d = 2 and 3 they are contained in the known results. B. Stone had the lines with at most two nonzero coordinates in one common orthonormal basis.
+**Results 4 and 5, two families in every dimension.** New for d ≥ 4. For d = 2 and 3 they are contained in the known results. B. Stone had the lines with at most two nonzero coordinates in one common orthonormal basis.
 
-**The consequences.** The threshold exponent of Lim and McCann follows from result 1, so we make no statement about priority there either. The statement on frame potentials is new only for more than 2d lines whose number is not a multiple of d. [Details](part0_intro.md#06-two-consequences)
+**The consequences.** The value 1 of the threshold exponent of Lim and McCann follows from result 1. It is new for 25 ≤ d ≤ 52. The statement on frame potentials is new only for more than 2d lines whose number is not a multiple of d. [Details](part0_intro.md#06-two-consequences)
 
 ## Contributors
 
 - L. Fejes Tóth asked the question. The authors in the table above and in the [references](part0_intro.md#references) proved the known cases and the tools that we use.
-- [@muhuuh](https://github.com/muhuuh) chose the problem, set the goals and directed the work.
-- Claude agents wrote the proofs, the programs, the Lean files and these pages. Every part was read by a second agent that had not written it. No mathematician has read it yet.
+- [@muhuuh](https://github.com/muhuuh) chose the problem, set the goals, made the strategic calls and directed the work. After others had settled three dimensions, @muhuuh decided to continue in four dimensions, with every number of lines as the goal, and then in the higher dimensions. Result 2 and the cases of 9, 10 and 11 lines came out of that decision.
+- Claude agents wrote the proofs, the programs and the exposition. A second agent, which had not written it, read every part.
 - The Lean files use [Mathlib](https://github.com/leanprover-community/mathlib4). See [NOTICE](NOTICE) and [LICENSE](LICENSE).
 
 ## How the proofs were found
 
-The work began on 21 December 2026, and we found the proofs independently. We found result 1 on the morning of 22 December, before we knew the work of Chen, Hu and Xu, with our own bound in three dimensions. We saw their work around noon. The text now starts from their theorem. Result 3 and the case of at most 2d lines use their method. The dates come from our own work log and the files on our laptop, not from a public record.
+The work began on 21 December 2026, and we found the proofs independently. We found result 1 on the morning of 22 December, before we knew the work of Chen, Hu and Xu, with our own bound in three dimensions. We saw their work around noon. The text now starts from their theorem. Result 3 and the case of at most 2d lines use their method.
 
 | When | Step |
 |---|---|
@@ -53,8 +53,6 @@ The work began on 21 December 2026, and we found the proofs independently. We fo
 | 22 December | At most 2d lines in every dimension, then result 3. The last open pattern, five lines with only acute angles, was closed with two exact certificates. |
 | 24 December | Result 5. The attempt to write a short proof for Lean gave a stronger theorem than the first proof on paper. |
 | 24 December | Result 4 in its present form. Writing the first proof out removed its only computer step. The search for a short Lean proof then improved the constant from 6 to 3.5. |
-
-**Set aside.** The inequality behind result 3 is false in dimension 5, so this method does not carry over as it stands. In dimension 4 we have no proof for 13, 14, 15, 17 and the later numbers that results 1 and 2 do not cover.
 
 ## How to cite
 

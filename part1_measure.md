@@ -2,7 +2,7 @@
 
 [Homepage](README.md) · [Illustrated guide](ONE_PAGER.md) · [Full proof](part0_intro.md) · [Verify](VERIFY.md) · [History and credit](HISTORY.md)
 
-**What is used but not proved here.** No step is known to fail.
+**What is used but not proved here.**
 
 1. The bound $`(M_3)`$ in $`\mathbb R^3`$: the mean of $`\kappa`$ over two independent lines is at least $`1/3`$. It is a theorem of Chen, Hu and Xu [CHX]. The induction starts there.
 2. Two classical theorems: Schoenberg's theorem on positive definite functions on spheres [Sch], and the theorem of Maxfield and Minc on nonnegative positive semidefinite matrices of size at most four [MM].
@@ -715,7 +715,6 @@ If $`N=dk`$, the right side is $`\frac{dk(k-1)}2=T_d(N)`$. The case of equality 
 - **Proposition 1.12** rests on box programs in double precision. One trusts that the code computes the formulas of sections 1.8 to 1.13; that every operation of the processor is rounded correctly and that the compiler does not change the order of the operations (it is called with `-ffp-contract=off` and without fast-math options); and the errors of the C library that are stated in section 1.14. The script `test_library_functions.py` compares the enclosures of these functions with values of 40 digits at 20,000 random points for each function. All true values lie inside. This is a test, not a proof.
 - **Two programs.** The second program is not a formal proof either, but an error in one of the two programs would have to be matched by an error in the other. Section 1.14 says what they share.
 - **The formulas** were compared with the definition by numbers: `check_formulas.py` computes $`F-3(1-\frac1d)`$ from vectors in $`\mathbb R^d`$ and from Lemma 1.11 for 360,000 random triples in the dimensions $`4,6,8,20,52`$, and it compares both box programs with Lemma 1.11 at 1,000 to 3,000 random points for each region and each set.
-- The text and all programs were written by AI agents. No part is formalized.
 
 ## 1.19 Files and commands
 

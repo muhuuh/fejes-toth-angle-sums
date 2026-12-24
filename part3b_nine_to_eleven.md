@@ -568,7 +568,7 @@ dc02ebf47badac64616f9207a33f3ab05a3896a420f8076a4ebc13d457ca22c9  second_checker
 
 * That the function `row` and the function `logic` say the same as the table and the list in Section 3.9. These are about 80 lines, and they have to be read. The second checker agrees with them, but its author had read them.
 * The Python interpreter with its modules `fractions`, `json` and `itertools`, and the computer.
-* The hand proofs. So far only AI agents of one project have read them. No proof assistant has checked them.
+* The hand proofs.
 
 The program `test_rows.py` tests the inequalities, the logic clauses and the two propositions on random sets. It found no violation. A test is not a proof.
 

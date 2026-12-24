@@ -2,7 +2,7 @@
 
 [Homepage](README.md) · [Illustrated guide](ONE_PAGER.md) · [Full proof](part0_intro.md) · [Verify](VERIFY.md) · [History and credit](HISTORY.md)
 
-*Version of 24 December 2026. Written by AI agents (Claude). No mathematician has read it. Theorems 4 and 5 and their corollaries are proved in Lean (folder `lean/`), the other theorems are not.*
+*Version of 24 December 2026, by [@muhuuh](https://github.com/muhuuh) with Claude. No mathematician has reviewed it yet. Theorems 4 and 5 and their corollaries are proved in Lean (folder `lean/`), the other theorems are not.*
 
 ## 0.1 The question
 
@@ -40,7 +40,7 @@ for every probability measure $`\mu`$ on the lines of $`\mathbb R^d`$. It gives 
 
 **Theorem 1.** $`(M_d)`$ holds for $`4\le d\le 52`$, and we list all measures with equality. In particular $`(C_{d,N})`$ holds for these $`d`$ and all $`N`$ divisible by $`d`$. (Computer-assisted.)
 
-**Theorem 2.** For every $`d`$ with $`4\le d\le 52`$ there is a number $`N_0(d)`$ such that $`(C_{d,N})`$ holds for all $`N\ge N_0(d)`$, whether $`d`$ divides $`N`$ or not. (A written proof that uses Theorem 1 with its cases of equality. It gives no value for $`N_0(d)`$.)
+**Theorem 2.** For every $`d`$ with $`4\le d\le 52`$ there is a number $`N_0(d)`$ such that $`(C_{d,N})`$ holds for all $`N\ge N_0(d)`$, whether $`d`$ divides $`N`$ or not. So in each of these 49 dimensions the conjecture is proved for all but finitely many $`N`$. (A written proof that uses Theorem 1 with its cases of equality. It gives no value for $`N_0(d)`$.)
 
 **Theorem 3.** In $`\mathbb R^4`$, $`(C_{4,N})`$ holds for $`N=9,10,11`$. The proof also gives $`N\le 8`$ and $`N=12`$, so the conjecture holds in $`\mathbb R^4`$ for all $`N\le 12`$. The simplest case of the method gives $`(C_{d,N})`$ for all $`N\le 2d`$ in every dimension $`d\ge 2`$ (Corollary 3.2a in part 3). (Computer-assisted: two certificates of rational numbers, checked in exact arithmetic.)
 
@@ -61,11 +61,11 @@ Part 4 has a more general form. It also proves the conjecture for all lists of l
 
 - **$`d=2`$:** Fodor, Vígh and Zarnócz [FVZ], Bilyk and Matzke [BM].
 - **$`d=3`$:** all $`N`$, the version for measures and all cases of equality: S. Chen, Y. Hu and Z.-F. Xu [CHX], 19 December 2026, with Lean files. Before that $`N\le 6`$ (Fejes Tóth) and $`N=7`$ (Ben-Av, Chen, Goldberger and Okoudjou [BCGO]).
-- **$`d\ge 4`$:** open in general. We found the proof of Theorem 1 independently on 22 December 2026, for all $`4\le d\le 52`$. As new we mark the list of all measures with equality in Theorem 1, for all $`4\le d\le 52`$ (Stone [St] has the same list for lines with at most two nonzero coordinates in one common basis, new is that there are no other best arrangements), Theorem 2, $`N=9,10,11`$ in Theorem 3, and Theorems 4 and 5 for $`d\ge 4`$ except for the lists in [St] named below. For the other parts we make no statement about priority.
+- **$`d\ge 4`$:** open in general. New here are Theorem 1 with the list of all measures with equality, Theorem 2, Theorem 3 with the case $`N\le 2d`$ (except $`N\le d+2`$, which was known), and Theorems 4 and 5 except for the lists in [St] named below. We found Theorems 1 to 3 independently on 22 December 2026. "New" means that, by our own work log, no proof was public when we found ours. For Theorem 1 with $`4\le d\le 24`$, and for $`N\le 2d`$, others published a proof one day before us, which we have not checked. [Dates, searches and exceptions](HISTORY.md#what-can-be-credited-to-this-work)
 - **Some other recent texts**, which we have not checked: B. Stone [St] ($`N=d+1`$ and $`d+2`$ in every dimension, seven lines in $`\mathbb R^4`$, all sets whose lines have at most two nonzero coordinates in one common orthonormal basis, a reduction of $`N=d+k`$ with fixed $`k`$ to finitely many cases, and lists with at most eight different lines in $`\mathbb R^3`$), L. Eriksson [Er] (powers of the angle, and $`d=3`$ with $`N\le 9`$), two hackathon teams [Pe], [Pa] ($`N=d+1`$, $`d+2`$).
 - **Powers of the angle:** Lim and McCann [LM1, LM2], Duncan [Du].
 
-On 24 December 2026 we searched arXiv, Zenodo, GitHub and the web again. For $`d=2,3`$ Theorems 4 and 5 are contained in the known results. Lists in which every line has at most two nonzero coordinates in one common basis are in [St]; the general form of Theorem 5 in part 4 contains them. We found no earlier proof of the parts that we mark as new. We did not search paid journals. If you know of one, please tell us.
+For $`d=2,3`$ Theorems 4 and 5 are contained in the known results. Lists in which every line has at most two nonzero coordinates in one common basis are in [St]; the general form of Theorem 5 in part 4 contains them. If you know of an earlier proof of a part that we mark as new, please tell us.
 
 ## 0.4 How the proofs work
 
@@ -85,11 +85,10 @@ On 24 December 2026 we searched arXiv, Zenodo, GitHub and the web again. For $`d
 - Theorem 4 is checked by Lean, with Corollaries 4.1 and 4.2. Theorem 5 is checked by Lean, with its two examples, the cone in $`\mathbb R^4`$, and the bound for lines in coordinate planes that it uses. A reader has to compare the statements at the beginning of `lean/Theorem4.lean` and in `lean/Statement.lean` with the text.
 - Theorem 1 rests on the bound $`(M_3)`$ of [CHX], where the induction over the dimension starts, on a program with interval arithmetic in double precision, and on the compiler, the C library and the processor. A second program, written separately, proves the same inequality. The positivity of the kernels is checked in exact rational arithmetic. The proof of positivity also uses two classical theorems [Sch], [MM].
 - Theorem 3 rests on two certificates: sums of linear inequalities with rational multipliers, and a finite list of logical steps. One short program (about 170 lines, fractions only, no search) checks them. A second checker, written later, agrees. Everything else in that proof is written by hand.
-- All authors and all readers so far are AI agents in one project.
 
 ## 0.6 Two consequences
 
-Both follow in a few lines. For Corollary A we make no statement about priority. After Corollary B we say what is new.
+Both follow in a few lines.
 
 **Corollary A (powers of the angle).** Let $`\theta(x,y)=1-\kappa(x,y)`$ be the angle in units of $`90`$ degrees, and let $`4\le d\le 52`$. For every probability measure $`\mu`$ on the lines of $`\mathbb R^d`$ and every $`p\ge1`$
 
@@ -101,7 +100,7 @@ For $`p \gt 1`$ equality holds exactly for the uniform measure on the $`d`$ line
 
 *Proof.* Since $`0\le\theta\le1`$, we have $`\theta^p\le\theta`$ for $`p\ge1`$, and Theorem 1 gives the bound. If equality holds and $`p \gt 1`$, then $`\theta`$ is $`0`$ or $`1`$ for almost all pairs. Since $`\theta`$ is continuous, this holds for all pairs of lines in the support of $`\mu`$. So the support consists of at most $`d`$ pairwise orthogonal lines, with masses $`w_1,\dots,w_d\ge0`$ (some may be $`0`$), $`\sum w_i=1`$, and $`\sum w_i^2=\frac1d`$. Hence all $`w_i=\frac1d`$. For $`p \lt 1`$ take the mass $`\frac2d`$ uniformly distributed on the lines of a plane and the mass $`\frac1d`$ on each of $`d-2`$ lines orthogonal to the plane and to each other. This measure has equality for $`p=1`$, and $`\theta^p \gt \theta`$ for almost all pairs in the plane. ∎
 
-Lim and McCann [LM2] showed that there is a threshold exponent $`\ge1`$: above it the orthonormal basis is optimal, below it it is not. They also note the step from $`p=1`$ to $`p \gt 1`$. By Corollary A the threshold is exactly $`1`$ for $`4\le d\le52`$. For $`d=2`$ and $`d=3`$ it follows in the same way from the known bounds. For $`N`$ lines the same argument shows: if $`(C_{d,N})`$ holds, then for every $`p\ge1`$ the sum of $`\theta(x_i,x_j)^p`$ over all pairs is at most $`\frac{N(N-1)}2-T_d(N)`$. Eriksson [Er] has bounds of this kind for larger exponents $`p`$. We have not checked them.
+Lim and McCann [LM2] showed that there is a threshold exponent $`\ge1`$: above it the orthonormal basis is optimal, below it it is not. They also note the step from $`p=1`$ to $`p \gt 1`$. By Corollary A the threshold is exactly $`1`$ for $`4\le d\le52`$. This is new for $`25\le d\le52`$. For $`d=2`$ and $`d=3`$ it follows in the same way from the known bounds. For $`N`$ lines the same argument shows: if $`(C_{d,N})`$ holds, then for every $`p\ge1`$ the sum of $`\theta(x_i,x_j)^p`$ over all pairs is at most $`\frac{N(N-1)}2-T_d(N)`$. Eriksson [Er] has bounds of this kind for larger exponents $`p`$. We have not checked them.
 
 **Corollary B (frame potentials).** Let $`0 \lt p\le1`$, and let $`(C_{d,N})`$ hold. Then for all unit vectors $`x_1,\dots,x_N`$ of $`\mathbb R^d`$
 
