@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. No mathematician has reviewed the text yet."
+title: "Sums of angles between lines: new cases of Fejes Tóth's conjecture in four and more dimensions"
+type: software
+authors:
+  - family-names: "Hornung"
+    given-names: "Valentin"
+    website: "https://github.com/muhuuh"
+date-released: "2026-12-24"
+version: "1.0.0"
+repository-code: "https://github.com/muhuuh/fejes-toth-angle-sums"
+license: Apache-2.0
+abstract: >-
+  L. Fejes Tóth asked in 1959 how large the sum of all angles between N lines
+  through one point can be. The conjectured answer, extended to dimension d, is
+  d orthogonal lines with the N lines divided over them as evenly as possible.
+  For 4 ≤ d ≤ 52 it is proved for all N divisible by d and
+  for all sufficiently large N, in dimension 4 also for
+  N = 9, 10 and 11. In every dimension it is proved for two families of
+  arrangements. The results on these families are checked in Lean 4. The others
+  are written proofs, two of them with computer checks. The conjecture stays
+  open in general.
+keywords:
+  - Fejes Tóth
+  - sum of angles between lines
+  - discrete geometry
+  - projective space
+  - p-frame potential
+  - interval arithmetic
+  - Lean 4
+  - formal verification

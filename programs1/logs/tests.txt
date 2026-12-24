@@ -1,0 +1,44 @@
+$ python check_formulas.py
+1. definition in R^d against the deviation form
+   d= 4  60000 triples  largest difference 3.1e-15   largest G -4.44e-16 (at A=0.0000 B=0.0000 q=0.0000)
+   d= 6  60000 triples  largest difference 3.6e-15   largest G -6.79e-08 (at A=0.0012 B=0.0017 q=0.0000)
+   d= 8  60000 triples  largest difference 3.8e-15   largest G -7.60e-06 (at A=0.1155 B=0.6625 q=0.0000)
+   d= 8  60000 triples  largest difference 7.1e-15   largest G -7.66e-06 (at A=0.0010 B=0.0036 q=0.0119)
+   d=20  60000 triples  largest difference 5.0e-15   largest G -4.78e-05 (at A=0.9919 B=0.9975 q=1.0023)
+   d=52  60000 triples  largest difference 5.2e-15   largest G -8.99e-06 (at A=0.2298 B=0.4788 q=0.0000)
+4. largest value of G at these triples: -4.44e-16
+2. enclosures of the box programs at single points: largest distance of the deviation form from the enclosure
+   X4   main 1: 8e-12 (3000)  main 2: 8e-12 (3000)  frame 1: 0e+00 (2000)  frame 2: 0e+00 (2068)  tube 1: 0e+00 (2068)  tube 2: 0e+00 (2068)  isosceles 1: 0e+00 (1000)  isosceles 2: 0e+00 (1000)
+   X8   main 1: 5e-12 (3000)  main 2: 5e-12 (3000)  frame 1: 0e+00 (2000)  frame 2: 0e+00 (2080)  tube 1: 0e+00 (2080)  tube 2: 0e+00 (2080)  isosceles 1: 0e+00 (1000)  isosceles 2: 0e+00 (1000)
+   Y8   main 1: 1e-11 (3000)  main 2: 1e-11 (3000)  frame 1: 0e+00 (2000)  frame 2: 0e+00 (2065)  tube 1: 0e+00 (2065)  tube 2: 0e+00 (2065)  isosceles 1: 0e+00 (1000)  isosceles 2: 0e+00 (1000)
+   Y52  main 1: 2e-11 (3000)  main 2: 2e-11 (3000)  frame 1: 0e+00 (2000)  frame 2: 0e+00 (2078)  tube 1: 0e+00 (2078)  tube 2: 0e+00 (2078)  isosceles 1: 0e+00 (1000)  isosceles 2: 0e+00 (1000)
+3. positivity in floating point
+   d= 4  smallest eigenvalues of C0..C3: 2e-06 2e-06 6e-06 2e-06   smallest value of M: 6.1e-04   smallest double integral of K_z: 9.7e-02
+   d= 8  smallest eigenvalues of C0..C3: 2e-07 1e-06 4e-06 2e-06   smallest value of M: 2.4e-03   smallest double integral of K_z: 1.1e-01
+   d= 8  smallest eigenvalues of C0..C3: 2e-06 2e-05 2e-05 6e-07   smallest value of M: 3.9e-04   smallest double integral of K_z: 1.4e-01
+   d=52  smallest eigenvalues of C0..C3: 1e-06 2e-06 2e-05 4e-06   smallest value of M: 5.4e-04   smallest double integral of K_z: 1.4e-01
+[run time 34 s]
+
+$ python test_library_functions.py
+program 1 sin               20000 points  ratio 0.189
+program 1 cos               20000 points  ratio 0.194
+program 1 sin(x)/x          20000 points  ratio 0.076
+program 1 derivative        20000 points  ratio 0.071
+program 1 asin(x)/x         20000 points  ratio 0.131
+program 1 derivative        20000 points  ratio 0.552
+program 1 atan(x)/x         20000 points  ratio 0.080
+program 1 derivative        20000 points  ratio 0.047
+program 1 asin              20000 points  ratio 0.150
+program 2 sin               20000 points  ratio 0.048
+program 2 sin '             20000 points  ratio 0.080
+program 2 sin ' '           20000 points  ratio 0.079
+program 2 atan              20000 points  ratio 0.135
+program 2 atan '            20000 points  ratio 0.038
+program 2 asin              20000 points  ratio 0.225
+program 2 asin '            20000 points  ratio 0.021
+program 2 asin ' '          20000 points  ratio 0.005
+program 2 sin(x)            20000 points  ratio 0.078
+program 2 cos(x)            20000 points  ratio 0.084
+ALL TRUE VALUES INSIDE
+[run time 45 s]
+

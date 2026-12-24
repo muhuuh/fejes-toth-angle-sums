@@ -1,0 +1,64 @@
+$ python program_1/prove.py data/X4.json 4 16 16
+2026-12-24 04:01 UTC input X4.json 3b9a225a226171cb {'interval_jets.h': '069c0f423dc049d6', 'kernels.h': 'a61d73584995070f', 'main_chart.cpp': '49ca839372d59a29', 'local_regions.cpp': '60cc62b6708bd4e8', 'prove.py': '8ffde0cdb09ceb7e'}
+regions: tube b <= min(1/64,A/16,(1-A)/16), frame 1-A <= 1/16
+exact identities {'E2': True, 'E3': True, 'E4': True, 'E5': True, 'nodes': True, 'symmetric': True, 'signs': True}
+main chart (A/B,B,q)             boxes   633006 open      0     34s
+crossing b<=A (A,b/A,q)          boxes    19395 open      0     35s
+crossing A<=b (A/b,b,q)          boxes     9977 open      0     36s
+isosceles (A,b)                  cells     1024 worst bound -0.035962
+frame C<=1                       boxes      274 open      0     37s  worst bound -0.007157
+frame C<=1, azimuth>=90          boxes      256 open      0     39s  worst bound -0.033751
+frame C>=1                       boxes      256 open      0     40s  worst bound -0.060496
+tube C<=1                        boxes     2156 open      0     40s
+tube C>=1                        boxes      799 open      0     40s
+PROVED (all parts closed)
+[run time 41 s]
+
+$ python program_1/prove.py data/X8.json 4 8 32
+2026-12-24 04:02 UTC input X8.json 3cd557f4d5c8f725 {'interval_jets.h': '069c0f423dc049d6', 'kernels.h': 'a61d73584995070f', 'main_chart.cpp': '49ca839372d59a29', 'local_regions.cpp': '60cc62b6708bd4e8', 'prove.py': '8ffde0cdb09ceb7e'}
+regions: tube b <= min(1/64,A/8,(1-A)/8), frame 1-A <= 1/32
+exact identities {'E2': True, 'E3': True, 'E4': True, 'E5': True, 'nodes': True, 'symmetric': True, 'signs': True}
+main chart (A/B,B,q)             boxes   817086 open      0     76s
+crossing b<=A (A,b/A,q)          boxes    63103 open      0     81s
+crossing A<=b (A/b,b,q)          boxes     6402 open      0     81s
+isosceles (A,b)                  cells     1024 worst bound -0.038211
+frame C<=1                       boxes      269 open      0     84s  worst bound -0.004888
+frame C<=1, azimuth>=90          boxes      256 open      0     85s  worst bound -0.052865
+frame C>=1                       boxes      256 open      0     87s  worst bound -0.066061
+tube C<=1                        boxes     6236 open      0     88s
+tube C>=1                        boxes     3761 open      0     88s
+PROVED (all parts closed)
+[run time 89 s]
+
+$ python program_1/prove.py data/Y8.json 4 16 16
+2026-12-24 04:03 UTC input Y8.json 80bea553f51a8602 {'interval_jets.h': '069c0f423dc049d6', 'kernels.h': 'a61d73584995070f', 'main_chart.cpp': '49ca839372d59a29', 'local_regions.cpp': '60cc62b6708bd4e8', 'prove.py': '8ffde0cdb09ceb7e'}
+regions: tube b <= min(1/64,A/16,(1-A)/16), frame 1-A <= 1/16
+exact identities {'E2': True, 'E3': True, 'E4': True, 'E5': True, 'nodes': True, 'symmetric': True, 'signs': True}
+main chart (A/B,B,q)             boxes   687257 open      0     42s
+crossing b<=A (A,b/A,q)          boxes    20244 open      0     43s
+crossing A<=b (A/b,b,q)          boxes     9698 open      0     44s
+isosceles (A,b)                  cells     1024 worst bound -0.041229
+frame C<=1                       boxes      364 open      0     54s  worst bound -0.000474
+frame C<=1, azimuth>=90          boxes      256 open      0     56s  worst bound -0.028626
+frame C>=1                       boxes      256 open      0     57s  worst bound -0.056838
+tube C<=1                        boxes     1868 open      0     58s
+tube C>=1                        boxes      896 open      0     58s
+PROVED (all parts closed)
+[run time 59 s]
+
+$ python program_1/prove.py data/Y52.json 4 8 16
+2026-12-24 04:04 UTC input Y52.json 8b2548e5d966f16c {'interval_jets.h': '069c0f423dc049d6', 'kernels.h': 'a61d73584995070f', 'main_chart.cpp': '49ca839372d59a29', 'local_regions.cpp': '60cc62b6708bd4e8', 'prove.py': '8ffde0cdb09ceb7e'}
+regions: tube b <= min(1/64,A/8,(1-A)/8), frame 1-A <= 1/16
+exact identities {'E2': True, 'E3': True, 'E4': True, 'E5': True, 'nodes': True, 'symmetric': True, 'signs': True}
+main chart (A/B,B,q)             boxes   512938 open      0     32s
+crossing b<=A (A,b/A,q)          boxes   108585 open      0     39s
+crossing A<=b (A/b,b,q)          boxes    33450 open      0     41s
+isosceles (A,b)                  cells     1024 worst bound -0.034631
+frame C<=1                       boxes      330 open      0     59s  worst bound -0.000451
+frame C<=1, azimuth>=90          boxes      258 open      0     61s  worst bound -0.000332
+frame C>=1                       boxes      256 open      0     62s  worst bound -0.046196
+tube C<=1                        boxes     8237 open      0     63s
+tube C>=1                        boxes    12117 open      0     64s
+PROVED (all parts closed)
+[run time 65 s]
+

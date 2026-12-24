@@ -1,0 +1,53 @@
+Sums of angles between lines, 24 December 2026
+Last lines of the output of every program, Windows 11, Python 3.13, clang 22.1.4. SHA256SUMS.txt lists the checksums of the files.
+
+programs3/check_certificates.py
+    certificate A: 33 items, 24 renamings, 792 checked combinations, largest denominator 4, 102 logic clauses, refutation with 53 steps: CORRECT
+programs3/check_certificates.py
+    certificate B: 446 items, 6 renamings, 2676 checked combinations, largest denominator 10, 136 logic clauses, refutation with 3322 steps: CORRECT
+programs3/second_checker.py
+    second checker, certificate A: 33 items, 24 renamings, 894 clauses, 53 steps: CORRECT
+programs3/second_checker.py
+    second checker, certificate B: 446 items, 6 renamings, 2812 clauses, 3322 steps: CORRECT
+programs3/six_roots.py
+    graphs with 6 vertices: 156, not 3-colorable: 37, closed by (a) 6, (b) 18, (c) 2, (d) 11, open 0
+programs1/positivity_exact.py
+    ALL CONDITIONS HOLD for d = 4..52
+programs1/positivity_exact_2.py
+    constants extrapolated to d = 53: refused; failing conditions: A2, C0, M
+programs1/program_1/build.sh
+    compiled
+programs1/program_1/prove.py data/X4.json
+    PROVED (all parts closed)
+programs1/program_1/prove.py data/X8.json
+    PROVED (all parts closed)
+programs1/program_1/prove.py data/Y8.json
+    PROVED (all parts closed)
+programs1/program_1/prove.py data/Y52.json
+    PROVED (all parts closed)
+programs1/program_2/build.sh
+    compiled
+programs1/program_2/prove.py data/X4.json local
+    ALL LOCAL PARTS CLOSED
+programs1/program_2/prove.py data/X4.json verify
+    MAIN CHART CLOSED
+programs1/program_2/prove.py data/X4.json sample
+    sample: root boxes 717 boxes 223977 open 0 largest bound -4.3912e-08 lines that differ from the record: 0 11s
+programs1/program_2/prove.py data/X8.json local
+    ALL LOCAL PARTS CLOSED
+programs1/program_2/prove.py data/X8.json verify
+    MAIN CHART CLOSED
+programs1/program_2/prove.py data/X8.json sample
+    sample: root boxes 717 boxes 173093 open 0 largest bound -7.8592e-08 lines that differ from the record: 0 9s
+programs1/program_2/prove.py data/Y8.json local
+    ALL LOCAL PARTS CLOSED
+programs1/program_2/prove.py data/Y8.json verify
+    MAIN CHART CLOSED
+programs1/program_2/prove.py data/Y8.json sample
+    sample: root boxes 717 boxes 220621 open 0 largest bound -7.891e-08 lines that differ from the record: 0 12s
+programs1/program_2/prove.py data/Y52.json local
+    ALL LOCAL PARTS CLOSED
+programs1/program_2/prove.py data/Y52.json verify
+    MAIN CHART CLOSED
+programs1/program_2/prove.py data/Y52.json sample
+    sample: root boxes 717 boxes 202737 open 0 largest bound -6.0658e-08 lines that differ from the record: 0 10s

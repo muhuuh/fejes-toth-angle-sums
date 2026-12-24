@@ -1,0 +1,11 @@
+Lemma 1: least S (must be >= 0): 2.3e-07
+Lemma 2: largest P(equal) - kappa (must be <= 0): 6.2e-13 ; largest error of the case of one plane: 2.3e-12
+Lemma 3: least S/A (must be >= .44444): 0.44898
+Lemma 4: (a) largest error: 3.3e-13 ; (b) largest quotient (must be <= 3.5): 3.4526
+Lemma 5: largest quotient (must be <= 3.5): 1.8768
+(4.3): least constant on a grid (must be <= .55556): 0.55215 ; control .55 fails: True
+(4.7) on 15000 random sets, d = 2 to 5: least left side - right side (must be >= 0): -1.4e-11 ; control with 0 in place of 7/2 fails: True ; (4.2): least C - T (must be >= 0): -1.4e-14
+Theorem 4 on 11010 of them: least kappa - T (must be >= 0): -5.7e-14 ; control with T + 1 fails: True
+Section 4.7: quotient of Lemma 5 for (e,-e,1), (1,0,-e), e = .0001 (limit 2.41421): 2.4140
+Section 4.7: t near (1,1,1), t' = (1,-1,0): P(equal) 0.3041, kappa 0.0003, S(t) 0.1755
+Section 4.7: two uniform lines of R^4: P(equal) 0.2501 +- 0.0005, mean of kappa 0.29736

@@ -1,0 +1,82 @@
+name: Program check
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "programs1/**"
+      - "programs3/**"
+      - SHA256SUMS.txt
+      - .github/workflows/programs.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  part-3:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: bash
+        working-directory: programs3
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Checksums
+        run: cd .. && sha256sum --check --quiet SHA256SUMS.txt
+      - name: Both certificates, first checker
+        run: |
+          python3 check_certificates.py | tee result.txt
+          test "$(grep -c ': CORRECT$' result.txt)" = 2
+      - name: Both certificates, second checker
+        run: |
+          python3 second_checker.py | tee result.txt
+          test "$(grep -c ': CORRECT$' result.txt)" = 2
+          python3 second_checker.py solve | tee result.txt
+          test "$(grep -c 'CONTRADICTION FOUND' result.txt)" = 2
+      - name: List of graphs
+        run: python3 six_roots.py | tee result.txt && tail -1 result.txt | grep -q "open 0$"
+
+  part-1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { set: X4, lambda: 16, edge: 16 }
+          - { set: X8, lambda: 8, edge: 32 }
+          - { set: Y8, lambda: 16, edge: 16 }
+          - { set: Y52, lambda: 8, edge: 16 }
+    defaults:
+      run:
+        shell: bash
+        working-directory: programs1
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Install numpy, mpmath and clang
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq clang python3-numpy python3-mpmath
+          clang --version
+      - name: Positivity, exact fractions
+        run: |
+          for f in positivity_exact.py positivity_exact_2.py; do
+            /usr/bin/python3 "$f" | tee result.txt
+            grep -qx "ALL CONDITIONS HOLD for d = 4..52" result.txt
+          done
+      - name: First box program
+        run: |
+          sh program_1/build.sh clang
+          /usr/bin/python3 program_1/prove.py data/${{ matrix.set }}.json 4 ${{ matrix.lambda }} ${{ matrix.edge }} | tee result.txt
+          tail -1 result.txt | grep -qx "PROVED (all parts closed)"
+      - name: Second box program, local regions, records and a sample of the main chart
+        run: |
+          sh program_2/build.sh clang
+          /usr/bin/python3 program_2/prove.py data/${{ matrix.set }}.json local 4 | tee result.txt
+          grep -qx "ALL LOCAL PARTS CLOSED" result.txt
+          /usr/bin/python3 program_2/prove.py data/${{ matrix.set }}.json verify records/main_chart_${{ matrix.set }}.csv.gz | tee result.txt
+          grep -qx "MAIN CHART CLOSED" result.txt
+          /usr/bin/python3 program_2/prove.py data/${{ matrix.set }}.json sample 40 4 records/main_chart_${{ matrix.set }}.csv.gz | tee result.txt
+          grep -q " open 0 " result.txt

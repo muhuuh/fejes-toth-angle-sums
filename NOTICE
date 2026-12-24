@@ -1,0 +1,15 @@
+Sums of angles between lines in four and more dimensions
+
+Copyright 2026 muhuuh, licensed under the Apache License, Version 2.0.
+https://github.com/muhuuh/fejes-toth-angle-sums
+
+The text, the programs and the Lean proofs were written by AI agents (Claude)
+in a project run by @muhuuh.
+
+The question is due to L. Fejes Toth (1959). The proof for up to
+twelve lines uses the method of S. Chen, Y. Hu and Z.-F. Xu
+(https://github.com/ZhefengXu/On-the-Fejes-Toth-problem-in-dimension-three).
+No files of that repository are included.
+The papers cited in the text remain credited to their authors.
+
+Lean and Mathlib are separate dependencies.

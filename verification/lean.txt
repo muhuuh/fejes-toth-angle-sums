@@ -1,0 +1,31 @@
+Sums of angles between lines, 24 December 2026
+Lean 4.33.1, Mathlib v4.33.1, Windows 11, each file compiled directly with lean against a prebuilt Mathlib.
+rc=0 means that Lean reported no error. leanchecker replays the compiled declarations in the kernel.
+
+Statement.lean SHA-256 7e67ca6ed3502bdf499932af2b57f7bdfb7bc157dc0dd4b798f71b1380131b9e
+Final.lean SHA-256 46413cabdfead54a4540c75161ea8cfcdeb2061c5f866c979ce410a390e239e8
+Theorem4.lean SHA-256 24026c64c100416c17489addbff13651fbefc7e5acc83af4706fe6a098275105
+Sanity.lean SHA-256 27209c11bbd017e91ee6c1733417609cfed8b1f5740150bf8353eecb12bb5ffa
+Sanity4.lean SHA-256 3912916ae650d2e34857bbe95d887c59eb5abf214df4b88fbd9e198250cfa9ef
+
+Statement rc=0 142 s
+'LineAngles.Proofs.boundIsAttained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineAngles.Proofs.coordinatePlanes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineAngles.Proofs.productCone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineAngles.Proofs.theorem5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineAngles.Proofs.nonnegativeCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineAngles.Proofs.orthogonalParts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineAngles.Proofs.oneCommonPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineAngles.Proofs.planesAndOneLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineAngles.Proofs.blocksTheorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineAngles.Proofs.aroundAnAxis' depends on axioms: [propext, Classical.choice, Quot.sound]
+Final rc=0 79 s
+'LineAngles.Proofs.addBases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineAngles.Proofs.basesAndFewLines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineAngles.Proofs.basesOfPartsAndFurtherLines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineAngles.Proofs.multipleAxesAndFurtherLines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LineAngles.Proofs.planesLinesAndFurtherLines' depends on axioms: [propext, Classical.choice, Quot.sound]
+Theorem4 rc=0 104 s
+Sanity rc=0 62 s
+Sanity4 rc=0 55 s
+leanchecker rc=0

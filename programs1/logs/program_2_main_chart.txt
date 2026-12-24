@@ -1,0 +1,44 @@
+$ python program_2/prove.py data/X4.json verify records/main_chart_X4.csv.gz
+2026-12-24 04:10 UTC verify input X4.json 3b9a225a226171cb {'intervals_and_jets.h': '6453fc7b75a122f1', 'boxes.cpp': '3524ad8e9d444241', 'prove.py': '1c28ee535abbdecf'}
+main_chart_X4.csv.gz root boxes 28672 of 28672 every index exactly once boxes 25146916 open 0 largest bound -1.0116e-09
+MAIN CHART CLOSED
+[run time 1 s]
+
+$ python program_2/prove.py data/X4.json sample 40 4 records/main_chart_X4.csv.gz
+2026-12-24 04:10 UTC sample input X4.json 3b9a225a226171cb {'intervals_and_jets.h': '6453fc7b75a122f1', 'boxes.cpp': '3524ad8e9d444241', 'prove.py': '1c28ee535abbdecf'}
+sample: root boxes 717 boxes 223977 open 0 largest bound -4.3912e-08 lines that differ from the record: 0 12s
+[run time 13 s]
+
+$ python program_2/prove.py data/X8.json verify records/main_chart_X8.csv.gz
+2026-12-24 04:11 UTC verify input X8.json 3cd557f4d5c8f725 {'intervals_and_jets.h': '6453fc7b75a122f1', 'boxes.cpp': '3524ad8e9d444241', 'prove.py': '1c28ee535abbdecf'}
+main_chart_X8.csv.gz root boxes 28672 of 28672 every index exactly once boxes 44086364 open 0 largest bound -1.0003e-09
+MAIN CHART CLOSED
+[run time 1 s]
+
+$ python program_2/prove.py data/X8.json sample 40 4 records/main_chart_X8.csv.gz
+2026-12-24 04:11 UTC sample input X8.json 3cd557f4d5c8f725 {'intervals_and_jets.h': '6453fc7b75a122f1', 'boxes.cpp': '3524ad8e9d444241', 'prove.py': '1c28ee535abbdecf'}
+sample: root boxes 717 boxes 173093 open 0 largest bound -7.8592e-08 lines that differ from the record: 0 9s
+[run time 10 s]
+
+$ python program_2/prove.py data/Y8.json verify records/main_chart_Y8.csv.gz
+2026-12-24 04:11 UTC verify input Y8.json 80bea553f51a8602 {'intervals_and_jets.h': '6453fc7b75a122f1', 'boxes.cpp': '3524ad8e9d444241', 'prove.py': '1c28ee535abbdecf'}
+main_chart_Y8.csv.gz root boxes 28672 of 28672 every index exactly once boxes 30931140 open 0 largest bound -1.0027e-09
+MAIN CHART CLOSED
+[run time 1 s]
+
+$ python program_2/prove.py data/Y8.json sample 40 4 records/main_chart_Y8.csv.gz
+2026-12-24 04:11 UTC sample input Y8.json 80bea553f51a8602 {'intervals_and_jets.h': '6453fc7b75a122f1', 'boxes.cpp': '3524ad8e9d444241', 'prove.py': '1c28ee535abbdecf'}
+sample: root boxes 717 boxes 220621 open 0 largest bound -7.891e-08 lines that differ from the record: 0 13s
+[run time 14 s]
+
+$ python program_2/prove.py data/Y52.json verify records/main_chart_Y52.csv.gz
+2026-12-24 04:11 UTC verify input Y52.json 8b2548e5d966f16c {'intervals_and_jets.h': '6453fc7b75a122f1', 'boxes.cpp': '3524ad8e9d444241', 'prove.py': '1c28ee535abbdecf'}
+main_chart_Y52.csv.gz root boxes 28672 of 28672 every index exactly once boxes 43069118 open 0 largest bound -1.0041e-09
+MAIN CHART CLOSED
+[run time 1 s]
+
+$ python program_2/prove.py data/Y52.json sample 40 4 records/main_chart_Y52.csv.gz
+2026-12-24 04:11 UTC sample input Y52.json 8b2548e5d966f16c {'intervals_and_jets.h': '6453fc7b75a122f1', 'boxes.cpp': '3524ad8e9d444241', 'prove.py': '1c28ee535abbdecf'}
+sample: root boxes 717 boxes 202737 open 0 largest bound -6.0658e-08 lines that differ from the record: 0 11s
+[run time 12 s]
+

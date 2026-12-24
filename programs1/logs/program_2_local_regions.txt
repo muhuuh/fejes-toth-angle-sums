@@ -1,0 +1,56 @@
+$ python program_2/prove.py data/X4.json local 4
+2026-12-24 04:07 UTC local input X4.json 3b9a225a226171cb {'intervals_and_jets.h': '6453fc7b75a122f1', 'boxes.cpp': '3524ad8e9d444241', 'prove.py': '1c28ee535abbdecf'}
+isosceles C=B: G/(A b) <= -0.056404
+frame type 1 branch 1        boxes      256 open 0  worst bound -0.0557  10s
+frame type 1 branch -1       boxes     1024 open 0  worst bound -0.0759  11s
+frame type -1 branch -1      boxes      256 open 0  worst bound -0.0719  15s
+tube type 1 branch 1         boxes     2206 open 0  worst bound -4.58e-05  15s
+tube type 1 branch -1        boxes     2030 open 0  worst bound -0.000152  15s
+tube type -1 branch -1       boxes     3850 open 0  worst bound -1.74e-05  15s
+crossing 1 (A,(1-B)/A,q)     boxes    49634 open 0  worst bound -1.6e-06  16s
+crossing 2 (A/(1-B),1-B,q)   boxes    14272 open 0  worst bound -2.31e-06  16s
+ALL LOCAL PARTS CLOSED
+[run time 18 s]
+
+$ python program_2/prove.py data/X8.json local 4
+2026-12-24 04:07 UTC local input X8.json 3cd557f4d5c8f725 {'intervals_and_jets.h': '6453fc7b75a122f1', 'boxes.cpp': '3524ad8e9d444241', 'prove.py': '1c28ee535abbdecf'}
+isosceles C=B: G/(A b) <= -0.072667
+frame type 1 branch 1        boxes      258 open 0  worst bound -0.0137  25s
+frame type 1 branch -1       boxes     1024 open 0  worst bound -0.0628  27s
+frame type -1 branch -1      boxes      256 open 0  worst bound -0.0631  31s
+tube type 1 branch 1         boxes     1548 open 0  worst bound -0.000115  31s
+tube type 1 branch -1        boxes     4138 open 0  worst bound -3.34e-06  31s
+tube type -1 branch -1       boxes     8878 open 0  worst bound -4.68e-06  31s
+crossing 1 (A,(1-B)/A,q)     boxes   273972 open 0  worst bound -1.09e-09  40s
+crossing 2 (A/(1-B),1-B,q)   boxes    44002 open 0  worst bound -2.44e-08  41s
+ALL LOCAL PARTS CLOSED
+[run time 41 s]
+
+$ python program_2/prove.py data/Y8.json local 4
+2026-12-24 04:08 UTC local input Y8.json 80bea553f51a8602 {'intervals_and_jets.h': '6453fc7b75a122f1', 'boxes.cpp': '3524ad8e9d444241', 'prove.py': '1c28ee535abbdecf'}
+isosceles C=B: G/(A b) <= -0.067401
+frame type 1 branch 1        boxes      258 open 0  worst bound -0.0168  33s
+frame type 1 branch -1       boxes     1024 open 0  worst bound -0.0906  35s
+frame type -1 branch -1      boxes      256 open 0  worst bound -0.0896  39s
+tube type 1 branch 1         boxes     3726 open 0  worst bound -0.000296  39s
+tube type 1 branch -1        boxes     3010 open 0  worst bound -5.78e-05  39s
+tube type -1 branch -1       boxes     7616 open 0  worst bound -3.33e-06  39s
+crossing 1 (A,(1-B)/A,q)     boxes    55086 open 0  worst bound -1.56e-07  41s
+crossing 2 (A/(1-B),1-B,q)   boxes    13172 open 0  worst bound -1.68e-05  41s
+ALL LOCAL PARTS CLOSED
+[run time 42 s]
+
+$ python program_2/prove.py data/Y52.json local 4
+2026-12-24 04:09 UTC local input Y52.json 8b2548e5d966f16c {'intervals_and_jets.h': '6453fc7b75a122f1', 'boxes.cpp': '3524ad8e9d444241', 'prove.py': '1c28ee535abbdecf'}
+isosceles C=B: G/(A b) <= -0.064455
+frame type 1 branch 1        boxes      266 open 0  worst bound -0.000453  94s
+frame type 1 branch -1       boxes     1024 open 0  worst bound -0.0649  95s
+frame type -1 branch -1      boxes      256 open 0  worst bound -0.0571  99s
+tube type 1 branch 1         boxes     1468 open 0  worst bound -0.000163  99s
+tube type 1 branch -1        boxes     2674 open 0  worst bound -9.31e-06  99s
+tube type -1 branch -1       boxes     5210 open 0  worst bound -8.9e-06  99s
+crossing 1 (A,(1-B)/A,q)     boxes   291746 open 0  worst bound -1.63e-08  105s
+crossing 2 (A/(1-B),1-B,q)   boxes    58188 open 0  worst bound -2.61e-07  106s
+ALL LOCAL PARTS CLOSED
+[run time 107 s]
+
