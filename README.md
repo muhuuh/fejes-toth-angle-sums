@@ -149,3 +149,5 @@ The next steps are a Lean proof of result 2 and a small value for N₀(4). If yo
 [Dates, evidence and other recent texts](HISTORY.md) · [All references](part0_intro.md#references)
 
 To cite this work, use [DOI 10.5281/zenodo.25591957](https://doi.org/10.5281/zenodo.25591957) or the [citation file](CITATION.cff). For the cases above please cite the papers named there. The files are available under the [Apache License 2.0](LICENSE). [Notice](NOTICE)
+
+**More proofs:** [Nikolov–Rafailov conjecture](https://github.com/muhuuh/nikolov-rafailov-lean) · [Lih–Wang permanent conjecture](https://github.com/muhuuh/lih-wang-permanent) · [Van de Lune–te Riele conjecture](https://github.com/muhuuh/power-sum-ratios-lean) · [Three primes in arithmetic progression](https://github.com/muhuuh/prime-progressions-lean) · [Erdős Problem 967](https://github.com/muhuuh/erdos-967-lean) · [Erdős Problem 122](https://github.com/muhuuh/erdos-122-lean) · [All results](https://github.com/muhuuh/open_math_solved)
