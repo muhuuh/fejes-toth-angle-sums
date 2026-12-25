@@ -142,7 +142,8 @@ The next steps are a Lean proof of result 2 and a small value for N₀(4). If yo
 
 - L. Fejes Tóth asked the question in [1959](https://doi.org/10.1007/BF02063286) for three dimensions.
 - The plane was settled by [F. Fodor, V. Vígh and T. Zarnócz](https://doi.org/10.1007/s00013-015-0847-1) (2016) and by [D. Bilyk and R. W. Matzke](https://arxiv.org/abs/1801.07837) (2019), three-dimensional space by [S. Chen, Y. Hu and Z.-F. Xu](https://github.com/ZhefengXu/On-the-Fejes-Toth-problem-in-dimension-three) (2026). Result 3 uses the method of Chen, Hu and Xu, and result 1 starts from their theorem.
-- [B. Stone](https://github.com/blakestone-x/math) (2026) has the lines with at most two nonzero coordinates in one common basis, with all best arrangements among them, and also states the cases of d + 1 and d + 2 lines.
+- The cases of d + 1 and d + 2 lines in every dimension were known from [M. Pelteshki and teammates](https://github.com/mpelteshki/climbing-to-the-frontier) (September 2026) and [S. Fujita](https://doi.org/10.6084/m9.figshare.35453830.v1) (21 December 2026, with all best arrangements).
+- [B. Stone](https://github.com/blakestone-x/math) (2026) has the lines with at most two nonzero coordinates in one common basis, with all best arrangements among them.
 - [@muhuuh](https://github.com/muhuuh) chose the problem and directed the work. Claude agents wrote the Lean proofs and these pages, including the written proofs. [Contributors](HISTORY.md#contributors)
 
 [Dates, evidence and other recent texts](HISTORY.md) · [All references](part0_intro.md#references)

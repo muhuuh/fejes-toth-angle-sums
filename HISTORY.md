@@ -29,7 +29,7 @@ Some other texts from December 2026 are listed in the [introduction](part0_intro
 
 **Result 2, all very large numbers of lines.** New for 4 ≤ d ≤ 52. It leaves only finitely many numbers of lines open in each of these 49 dimensions.
 
-**Result 3, at most twelve lines in dimension 4 and at most 2d lines in dimension d.** New for d ≥ 4, except for at most d + 2 lines. Up to d lines the statement is immediate, and d + 1 and d + 2 lines were known. We found these proofs independently on 22 December 2026. The method is that of Chen, Hu and Xu, who used it in three dimensions.
+**Result 3, at most twelve lines in dimension 4 and at most 2d lines in dimension d.** New for d ≥ 4, except for at most d + 2 lines. Up to d lines the statement is immediate, and d + 1 and d + 2 lines were known from M. Pelteshki and teammates and from S. Fujita. We found these proofs independently on 22 December 2026. The method is that of Chen, Hu and Xu, who used it in three dimensions.
 
 **Results 4 and 5, two families in every dimension.** New for d ≥ 4. For d = 2 and 3 they are contained in the known results. B. Stone had the lines with at most two nonzero coordinates in one common orthonormal basis.
 
