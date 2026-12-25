@@ -69,7 +69,7 @@ For example, $`V`$ can consist of any orthonormal bases of $`\mathbb{R}^d`$ and 
 
 **Corollary 4.3.** If all lines of $`V`$ lie in the $`d(d-1)/2`$ coordinate planes of one frame, then $`\kappa(V)\ge T_d(N)`$, for every $`N`$.
 
-This is known: B. Stone [St] proves it with another method (see part 0).
+B. Stone [St] published this case first, with another method. We found it independently (see part 0).
 
 *Proof.* Lemma 2 for every pair gives $`C\le\kappa(V)`$. Use (4.2). ∎
 

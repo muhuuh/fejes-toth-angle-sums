@@ -31,7 +31,7 @@ Some other texts from December 2026 are listed in the [introduction](part0_intro
 
 **Result 3, at most twelve lines in dimension 4 and at most 2d lines in dimension d.** New for d ≥ 4, except for at most d + 2 lines. Up to d lines the statement is immediate, and d + 1 and d + 2 lines were known from M. Pelteshki and teammates and from S. Fujita. We found these proofs independently on 22 December 2026. The method is that of Chen, Hu and Xu, who used it in three dimensions.
 
-**Results 4 and 5, two families in every dimension.** New for d ≥ 4. For d = 2 and 3 they are contained in the known results. B. Stone had the lines with at most two nonzero coordinates in one common orthonormal basis.
+**Results 4 and 5, two families in every dimension.** New for d ≥ 4. For d = 2 and 3 they are contained in the known results. We found the bound for lines with at most two nonzero coordinates in one common basis on 22 December 2026, by our own work log. B. Stone published this case first, later that day, with all best arrangements.
 
 **The consequences.** The value 1 of the threshold exponent of Lim and McCann follows from result 1. It is new for 25 ≤ d ≤ 52. The statement on frame potentials is new only for more than 2d lines whose number is not a multiple of d. [Details](part0_intro.md#06-two-consequences)
 
