@@ -12,13 +12,13 @@ Some letters are used again with another meaning in a later section. Each sectio
 
 ## 3.0 Statement
 
-**Theorem 3.** In $`\mathbb R^4`$, $`\kappa(V)\ge T_4(N)`$ holds for all lists $`V`$ of $`N=9,10,11`$ lines. The proof below also gives $`N\le 8`$ and $`N=12`$, so it holds for all $`N\le 12`$.
+**Theorem 3.** In $`ℝ^4`$, $`\kappa(V)\ge T_4(N)`$ holds for all lists $`V`$ of $`N=9,10,11`$ lines. The proof below also gives $`N\le 8`$ and $`N=12`$, so it holds for all $`N\le 12`$.
 
 The simplest case of the method, the inequality $`F_1\le|u|^2`$, works in every dimension. It gives the conjecture for all $`N\le 2d`$ (Corollary 3.2a).
 
 Theorem 3 follows from an inequality for one vector $`u`$, which is then averaged over all directions of $`u`$. This method is due to Chen, Hu and Xu [CHX]. From them we take the pair cost $`H_{ij}`$ below, the averaging (Lemma 3.2) and the inequality $`F_1\le|u|^2`$ (part of Lemma 3.3). We prove these facts again, so that nothing has to be looked up.
 
-**The quantities.** Let $`u\in\mathbb R^4`$ and let $`V=(x_1,\dots,x_n)`$ be unit vectors. We replace $`x_i`$ by $`-x_i`$ where necessary, so that $`a_i=u\cdot x_i\ge 0`$. Put $`t_i=a_i^2`$, $`c_{ij}=x_i\cdot x_j`$, $`c^+=\max(c,0)`$, $`L=|u|^2`$ and
+**The quantities.** Let $`u\in ℝ^4`$ and let $`V=(x_1,\dots,x_n)`$ be unit vectors. We replace $`x_i`$ by $`-x_i`$ where necessary, so that $`a_i=u\cdot x_i\ge 0`$. Put $`t_i=a_i^2`$, $`c_{ij}=x_i\cdot x_j`$, $`c^+=\max(c,0)`$, $`L=|u|^2`$ and
 
 ```math
 H_{ij}=\min_{p,q\ge 0}\Bigl[(a_i-p)^2+(a_j-q)^2+2c_{ij}^+\ pq\Bigr].\qquad\text{(3.1)}
@@ -26,7 +26,7 @@ H_{ij}=\min_{p,q\ge 0}\Bigl[(a_i-p)^2+(a_j-q)^2+2c_{ij}^+\ pq\Bigr].\qquad\text{
 
 We call $`H_{ij}`$ the *pair cost*. Let $`T(V)=\sum_i t_i`$, $`H(V)=\sum_{i\lt j}H_{ij}`$ and $`F_k(V)=kT(V)-H(V)`$.
 
-**Theorem 3.1.** For every $`u\in\mathbb R^4`$ and every finite list $`V`$ of lines in $`\mathbb R^4`$
+**Theorem 3.1.** For every $`u\in ℝ^4`$ and every finite list $`V`$ of lines in $`ℝ^4`$
 
 ```math
 F_2(V)=2\sum_i t_i-\sum_{i\lt j}H_{ij}\ \le\ 3|u|^2 .
@@ -58,17 +58,17 @@ L_{ij}=|P_{ij}u|^2=t_j+\frac{(a_i-c_{ij}a_j)^2}{1-c_{ij}^2},\qquad H_{ij}=\frac{
 
 In all cases $`0\le H_{ij}\le\min(t_i,t_j)`$, and there is a minimizer with $`0\le p\le a_i`$, $`0\le q\le a_j`$.
 
-**Lemma 3.2 (average, [CHX]).** Let $`u`$ be uniformly distributed on the unit sphere of $`\mathbb R^d`$, $`d\ge 2`$. Then $`\mathbb E\ t_i=1/d`$ and $`\mathbb E\ H_{ij}=\kappa(x_i,x_j)/d`$.
+**Lemma 3.2 (average, [CHX]).** Let $`u`$ be uniformly distributed on the unit sphere of $`ℝ^d`$, $`d\ge 2`$. Then $`𝔼\ t_i=1/d`$ and $`𝔼\ H_{ij}=\kappa(x_i,x_j)/d`$.
 
-*Proof.* The first formula is clear. If $`x_i=x_j`$, then $`H_{ij}=t_i`$ and $`\kappa=1`$. Let the lines be different and let $`\theta\in(0,\pi/2]`$ be their angle. $`H_{ij}`$ depends only on the projection $`v`$ of $`u`$ to the plane of the two lines. It is homogeneous of degree $`2`$ in $`v`$. The direction of $`v`$ is uniform and independent of $`|v|`$, and $`\mathbb E|v|^2=2/d`$. So we need the mean of $`H_{ij}`$ over unit vectors $`v`$ in the plane. The two lines divide the directions modulo $`\pi`$ into an arc of length $`\theta`$ and an arc of length $`\pi-\theta`$.
+*Proof.* The first formula is clear. If $`x_i=x_j`$, then $`H_{ij}=t_i`$ and $`\kappa=1`$. Let the lines be different and let $`\theta\in(0,\pi/2]`$ be their angle. $`H_{ij}`$ depends only on the projection $`v`$ of $`u`$ to the plane of the two lines. It is homogeneous of degree $`2`$ in $`v`$. The direction of $`v`$ is uniform and independent of $`|v|`$, and $`𝔼|v|^2=2/d`$. So we need the mean of $`H_{ij}`$ over unit vectors $`v`$ in the plane. The two lines divide the directions modulo $`\pi`$ into an arc of length $`\theta`$ and an arc of length $`\pi-\theta`$.
 
 In the first arc $`v`$ makes angles $`\alpha`$ and $`\theta-\alpha`$ with the turned vectors $`x_i,x_j`$, and their product is $`\cos\theta`$. The pair is free (or $`\theta=\pi/2`$), $`L_{ij}=1`$, and $`H_{ij}=\cos^2\alpha+\cos^2(\theta-\alpha)-1=\cos\theta\cos(2\alpha-\theta)`$. The integral over $`\alpha\in[0,\theta]`$ is $`\cos\theta\sin\theta`$.
 
 In the second arc let $`s`$ be the angle between $`v`$ and the nearer line. If $`s+\theta\le\pi/2`$, then the nearer line covers the other one and $`H_{ij}=\cos^2(s+\theta)`$. If $`s+\theta\gt\pi/2`$, the turned vectors have a product $`\le 0`$ and $`H_{ij}=0`$. The two sides together give $`2\int_\theta^{\pi/2}\cos^2 s\ ds=\frac\pi2-\theta-\sin\theta\cos\theta`$.
 
-The sum is $`\frac\pi2-\theta=\frac\pi2\kappa`$. So the mean over the directions, an interval of length $`\pi`$, is $`\kappa/2`$, and $`\mathbb E\ H_{ij}=\frac2d\cdot\frac\kappa2`$. ∎
+The sum is $`\frac\pi2-\theta=\frac\pi2\kappa`$. So the mean over the directions, an interval of length $`\pi`$, is $`\kappa/2`$, and $`𝔼\ H_{ij}=\frac2d\cdot\frac\kappa2`$. ∎
 
-**Proof of Theorem 3 from Theorem 3.1.** For $`N\le 4`$ we have $`T_4(N)=0`$. Take the average of $`F_1(V)\le|u|^2`$ (Lemma 3.3 below) over the unit sphere of $`\mathbb R^4`$: $`\frac N4-\frac{\kappa(V)}4\le 1`$, so $`\kappa(V)\ge N-4`$. For $`4\le N\le 8`$ this is $`T_4(N)`$. The average of $`F_2(V)\le 3|u|^2`$ is $`\frac{2N}4-\frac{\kappa(V)}4\le 3`$, so
+**Proof of Theorem 3 from Theorem 3.1.** For $`N\le 4`$ we have $`T_4(N)=0`$. Take the average of $`F_1(V)\le|u|^2`$ (Lemma 3.3 below) over the unit sphere of $`ℝ^4`$: $`\frac N4-\frac{\kappa(V)}4\le 1`$, so $`\kappa(V)\ge N-4`$. For $`4\le N\le 8`$ this is $`T_4(N)`$. The average of $`F_2(V)\le 3|u|^2`$ is $`\frac{2N}4-\frac{\kappa(V)}4\le 3`$, so
 
 ```math
 \kappa(V)\ \ge\ 2N-12 .
@@ -76,9 +76,9 @@ The sum is $`\frac\pi2-\theta=\frac\pi2\kappa`$. So the mean over the directions
 
 For $`8\le N\le 12`$ this is $`T_4(N)`$: for $`N=8+r`$, $`0\le r\le 3`$, we have $`T_4(N)=4+2r`$, and $`T_4(12)=12`$. ∎
 
-**Corollary 3.2a (at most $`2d`$ lines, every dimension).** Let $`d\ge 2`$ and $`N\le 2d`$. Then $`\kappa(V)\ge T_d(N)`$ for all $`N`$ lines $`V`$ in $`\mathbb R^d`$, repetitions allowed.
+**Corollary 3.2a (at most $`2d`$ lines, every dimension).** Let $`d\ge 2`$ and $`N\le 2d`$. Then $`\kappa(V)\ge T_d(N)`$ for all $`N`$ lines $`V`$ in $`ℝ^d`$, repetitions allowed.
 
-*Proof.* For $`N\le d`$ we have $`T_d(N)=0`$. Let $`d\le N\le 2d`$. The definitions of $`t_i`$, $`H_{ij}`$ and $`F_1`$ and the proof of $`F_1(V)\le|u|^2`$ (Lemma 3.3) make sense word for word in $`\mathbb R^d`$. By Lemma 3.2 the average of $`F_1(V)\le|u|^2`$ over the unit sphere of $`\mathbb R^d`$ is $`\frac Nd-\frac{\kappa(V)}d\le 1`$, so $`\kappa(V)\ge N-d`$. This is $`T_d(N)`$: for $`N=d+r`$ with $`0\le r\lt d`$ there are $`r`$ pairs of equal lines, and $`T_d(2d)=d`$. ∎
+*Proof.* For $`N\le d`$ we have $`T_d(N)=0`$. Let $`d\le N\le 2d`$. The definitions of $`t_i`$, $`H_{ij}`$ and $`F_1`$ and the proof of $`F_1(V)\le|u|^2`$ (Lemma 3.3) make sense word for word in $`ℝ^d`$. By Lemma 3.2 the average of $`F_1(V)\le|u|^2`$ over the unit sphere of $`ℝ^d`$ is $`\frac Nd-\frac{\kappa(V)}d\le 1`$, so $`\kappa(V)\ge N-d`$. This is $`T_d(N)`$: for $`N=d+r`$ with $`0\le r\lt d`$ there are $`r`$ pairs of equal lines, and $`T_d(2d)=d`$. ∎
 
 For Theorem 3 it remains to prove Theorem 3.1.
 
@@ -214,7 +214,7 @@ H_{ij}(w)=(w\cdot x_i)^2-\bigl((w\cdot z_{ij})^+\bigr)^2,\qquad z_{ij}=\frac{x_i
 
 So near the ray of $`u`$ we have $`F_2(w)=q(w)+\sum((w\cdot z_{ij})^+)^2`$ with a quadratic form $`q`$ and a sum over the border pairs. The trace of $`q`$ is $`2n`$ minus $`1`$ for each covering pair; a free pair contributes $`1+1-2=0`$. By (1) the number of covering pairs is the number $`n-r`$ of covered lines. So $`\mathrm{tr}\ q=n+r`$.
 
-Let $`v\perp u`$ be a unit vector and $`s\gt 0`$ small. Add the inequality $`F_2(\cos s\ u\pm\sin s\ v)\le\lambda`$ for both signs. As $`q(u)=\lambda`$, this gives $`2\lambda\cos^2s+\sin^2s\ \bigl[2q(v)+\sum(v\cdot z_{ij})^2\bigr]\le 2\lambda`$. So $`q(v)+\frac12\sum(v\cdot z_{ij})^2\le\lambda`$. For $`v=u`$ this holds with equality. The sum over an orthonormal basis of $`\mathbb R^4`$ that contains $`u`$ is $`n+r+\frac12\cdot(\text{number of border pairs})\le 4\lambda=12+4\varepsilon`$.
+Let $`v\perp u`$ be a unit vector and $`s\gt 0`$ small. Add the inequality $`F_2(\cos s\ u\pm\sin s\ v)\le\lambda`$ for both signs. As $`q(u)=\lambda`$, this gives $`2\lambda\cos^2s+\sin^2s\ \bigl[2q(v)+\sum(v\cdot z_{ij})^2\bigr]\le 2\lambda`$. So $`q(v)+\frac12\sum(v\cdot z_{ij})^2\le\lambda`$. For $`v=u`$ this holds with equality. The sum over an orthonormal basis of $`ℝ^4`$ that contains $`u`$ is $`n+r+\frac12\cdot(\text{number of border pairs})\le 4\lambda=12+4\varepsilon`$.
 
 (5) By (3) and (4) $`n+r\lt 12+8/n`$. With $`r\ge 1`$ this gives $`n\le 11`$. With $`r\ge 4`$ it gives $`n\lt 8+8/n`$, so $`n\le 8`$. For $`n=8`$ we get $`r\lt 5`$, for $`n=7`$ we get $`r\lt 5+8/7`$, so $`r\le 6`$. For $`n\le 6`$ we have $`r\le n`$. It remains to exclude $`n=7`$, $`r=6`$.
 
@@ -308,7 +308,7 @@ d(c_{rs})\ \ge\ 1-H_{pr}-H_{ps}+h_{rs} .
 
 because $`c\le c_r/c_s\le 1\le c_s/c_r`$.
 
-*Step 3.* Let $`c_{rs}\gt c^\ast`$. We show $`d(c)\ge d(c^\ast)`$ for $`c^\ast\lt c\lt c_{rs}`$; the end point follows by continuity. The Gram determinant $`1-c^2-c_r^2-c_s^2+2cc_rc_s`$ of $`r,s,p`$ is concave in $`c`$. At $`c^\ast`$ it is $`(1-c^{\ast 2})(1-c_s^2)\gt 0`$, at $`c_{rs}`$ it is $`\ge 0`$. So it is positive for $`c^\ast\le c\lt c_{rs}`$. Therefore there are independent unit vectors in $`\mathbb R^3`$ with these products, and a vector whose products with them are $`a_r,a_s,1`$. The cone value $`L_3(c)`$ is at most the squared length of this vector (the *span value*), with equality if there is a maximizer with three positive coefficients.
+*Step 3.* Let $`c_{rs}\gt c^\ast`$. We show $`d(c)\ge d(c^\ast)`$ for $`c^\ast\lt c\lt c_{rs}`$; the end point follows by continuity. The Gram determinant $`1-c^2-c_r^2-c_s^2+2cc_rc_s`$ of $`r,s,p`$ is concave in $`c`$. At $`c^\ast`$ it is $`(1-c^{\ast 2})(1-c_s^2)\gt 0`$, at $`c_{rs}`$ it is $`\ge 0`$. So it is positive for $`c^\ast\le c\lt c_{rs}`$. Therefore there are independent unit vectors in $`ℝ^3`$ with these products, and a vector whose products with them are $`a_r,a_s,1`$. The cone value $`L_3(c)`$ is at most the squared length of this vector (the *span value*), with equality if there is a maximizer with three positive coefficients.
 
 At $`c^\ast`$ the parts of $`x_r`$ and $`x_p`$ orthogonal to $`x_s`$ are orthogonal to each other, because $`c_r-c^\ast c_s=0`$. So the span value is $`L_2(c^\ast)+L_{ps}-t_s`$, and
 
@@ -379,7 +379,7 @@ $`P`$ and $`H_{pq}`$ do not depend on $`z`$, and $`S=K+(1-K)z`$. So $`D`$ is con
 
 ## 3.6 Four lines
 
-**Proposition 3.15.** Let $`Q`$ be a set of four pairwise free lines in $`\mathbb R^4`$. Then at least one of the following seven partitions of $`Q`$ is good:
+**Proposition 3.15.** Let $`Q`$ be a set of four pairwise free lines in $`ℝ^4`$. Then at least one of the following seven partitions of $`Q`$ is good:
 
 * the six partitions $`\lbrace k,l\rbrace,\lbrace i\rbrace,\lbrace j\rbrace`$ ("$`k,l`$ merged"); by (3.7) this partition is good if and only if
 
@@ -393,7 +393,7 @@ E_{ikl}+E_{jkl}\ \ge\ H_{kl} ;\qquad\text{(3.14)}
 \sum_{r\in Q}E_{Q-r}\ \ge\ |u|^2-F_1(Q) .\qquad\text{(3.15)}
 ```
 
-Here $`\mathbb R^4`$ may be replaced by any space of smaller dimension, because this is a subspace.
+Here $`ℝ^4`$ may be replaced by any space of smaller dimension, because this is a subspace.
 
 *Proof.* **Case 1: some $`p`$ beats a pair $`\lbrace k,l\rbrace`$ whose X-sum at $`p`$ is $`\le 1`$.** By Lemma 3.12(a) $`E_{pkl}\ge H_{kl}`$, and (3.14) holds for $`k,l`$.
 
@@ -401,7 +401,7 @@ Here $`\mathbb R^4`$ may be replaced by any space of smaller dimension, because 
 
 **Case 3: all X-sums of pairs are $`\le 1`$, nobody beats anybody, and $`c_{kl}\le x+y`$ for some pair,** where $`x=c_{ki}c_{li}`$, $`y=c_{kj}c_{lj}`$. Let $`h(c)`$ be the pair cost of $`a_k,a_l`$ with the product $`c`$. It is a minimum of affine functions of $`c`$, so it is concave, and $`h(0)=0`$. It does not decrease. By Lemma 3.12(b) $`E_{ikl}+E_{jkl}\ge h(x)+h(y)\ge h(x+y)\ge h(c_{kl})=H_{kl}`$ (extend $`h`$ to all $`c\ge 0`$ by the same formula (3.1)).
 
-**Case 4: all X-sums of pairs are $`\le 1`$, and $`c_{kl}\gt c_{ki}c_{li}+c_{kj}c_{lj}`$ for all six pairs.** We show (3.15). First let the four lines be linearly independent. Let $`G`$ be their Gram matrix, $`M=G^{-1}`$ and $`\beta=Ma`$, so that $`u=\sum\beta_ix_i`$. **Here we use the dimension: four independent lines span $`\mathbb R^4`$.** So $`|u|^2=a^TMa`$.
+**Case 4: all X-sums of pairs are $`\le 1`$, and $`c_{kl}\gt c_{ki}c_{li}+c_{kj}c_{lj}`$ for all six pairs.** We show (3.15). First let the four lines be linearly independent. Let $`G`$ be their Gram matrix, $`M=G^{-1}`$ and $`\beta=Ma`$, so that $`u=\sum\beta_ix_i`$. **Here we use the dimension: four independent lines span $`ℝ^4`$.** So $`|u|^2=a^TMa`$.
 
 *(4a) $`M_{kl}\lt 0`$ for $`k\ne l`$.* The parts of $`x_k`$ and $`x_l`$ orthogonal to $`x_i,x_j`$ have the product $`\bigl[c_{kl}(1-c_{ij}^2)-x-y+c_{ij}z\bigr]/(1-c_{ij}^2)`$ with $`x,y`$ as above and $`z=c_{ki}c_{lj}+c_{kj}c_{li}`$. $`M_{kl}`$ has the opposite sign. By assumption $`c_{ki}\gt c_{kj}c_{ij}`$, $`c_{kj}\gt c_{ki}c_{ij}`$, $`c_{li}\gt c_{lj}c_{ij}`$ and $`c_{lj}\gt c_{li}c_{ij}`$. This gives $`z\ge 2c_{ij}y`$ and $`z\ge 2c_{ij}x`$, so $`z\ge c_{ij}(x+y)`$. The bracket is at least $`(1-c_{ij}^2)(c_{kl}-x-y)\gt 0`$.
 
@@ -423,6 +423,6 @@ I=\sum_{\text{walks through all four lines}}\beta_{\text{first}}\ \beta_{\text{l
 
 *(4d) $`I\ge 0`$.* If all $`\beta_i\ge 0`$, this is clear. Let one of them be negative, say $`\beta_4\lt 0`$. In the projection of $`u`$ to the span of $`Q-j`$, $`j\in\lbrace 1,2,3\rbrace`$, the coefficient of $`x_4`$ is $`\beta_4+\beta_j|M_{4j}|/M_{jj}`$. By (4b) it is $`\ge 0`$. So $`\beta_j\gt 0`$ and $`\beta_j|M_{4j}|/M_{jj}\ge|\beta_4|`$ for $`j=1,2,3`$. The walks with a negative value have exactly one end at $`4`$. Let $`W`$ be such a walk that starts at $`4`$ and ends at $`e\ne 4`$. The three walks $`jW`$, $`j=1,2,3`$, that start with $`j`$ and then follow $`W`$, have the values $`\beta_j(|M_{4j}|/M_{jj})\ w(W)\beta_e\ge|\text{value of }W|`$. We charge one third of $`|\text{value of }W|`$ to each of them. In the same way we treat walks that end at $`4`$ and start elsewhere, with the walks $`Wj`$. A charged walk has both ends different from $`4`$, so its value is $`\ge 0`$. It is charged at most once from its first step and at most once from its last step, so at most $`\frac23`$ of its value. All other walks have values $`\ge 0`$. So $`I\ge 0`$.
 
-**Dependent lines.** Let the four lines be dependent. They are the limit of independent quadruples of unit vectors in $`\mathbb R^4`$. The strict inequalities $`c_{ij}\gt 0`$ and $`a_i\gt c_{ij}a_j`$ remain true near the limit. For each of these quadruples one of the seven inequalities (3.14), (3.15) holds, so one of them holds for infinitely many. Both sides are continuous in the lines, so it holds in the limit. ∎
+**Dependent lines.** Let the four lines be dependent. They are the limit of independent quadruples of unit vectors in $`ℝ^4`$. The strict inequalities $`c_{ij}\gt 0`$ and $`a_i\gt c_{ij}a_j`$ remain true near the limit. For each of these quadruples one of the seven inequalities (3.14), (3.15) holds, so one of them holds for infinitely many. Both sides are continuous in the lines, so it holds in the limit. ∎
 
 [Next: sections 3.7 to 3.14](part3b_nine_to_eleven.md)

@@ -4,7 +4,7 @@
 
 **What is used but not proved here.**
 
-1. The bound $`(M_3)`$ in $`\mathbb R^3`$: the mean of $`\kappa`$ over two independent lines is at least $`1/3`$. It is a theorem of Chen, Hu and Xu [CHX]. The induction starts there.
+1. The bound $`(M_3)`$ in $`ℝ^3`$: the mean of $`\kappa`$ over two independent lines is at least $`1/3`$. It is a theorem of Chen, Hu and Xu [CHX]. The induction starts there.
 2. Two classical theorems: Schoenberg's theorem on positive definite functions on spheres [Sch], and the theorem of Maxfield and Minc on nonnegative positive semidefinite matrices of size at most four [MM].
 3. The inequality for three lines (Proposition 1.12) is proved by a computer in double precision interval arithmetic. The accuracy of the C library functions sin, cos, arcsin, arctan is trusted. It was tested on samples, not proved. The compiler and the processor are trusted too. Section 1.18 has the full list.
 
@@ -12,15 +12,15 @@ Some letters are used again with another meaning in a later section. Each sectio
 
 ## 1.1 Statement
 
-Lines go through the origin of $`\mathbb R^d`$ and are given by unit vectors. The unit of angle is $`90`$ degrees unless we say "radians". For two lines $`x,y`$ let
+Lines go through the origin of $`ℝ^d`$ and are given by unit vectors. The unit of angle is $`90`$ degrees unless we say "radians". For two lines $`x,y`$ let
 
 ```math
 \alpha(x,y)=\frac2\pi\arccos|\langle x,y\rangle|\in[0,1],\qquad \kappa(x,y)=1-\alpha(x,y)=\frac2\pi\arcsin|\langle x,y\rangle| .
 ```
 
-A measure is a Borel measure on the compact space of lines of $`\mathbb R^d`$. For $`N`$ lines $`V=(x_1,\dots,x_N)`$, repetitions allowed, let $`\kappa(V)=\sum_{i \lt j}\kappa(x_i,x_j)`$. For $`N=dk+r`$ with $`0\le r \lt d`$ let $`T_d(N)=\frac{dk(k-1)}2+rk`$.
+A measure is a Borel measure on the compact space of lines of $`ℝ^d`$. For $`N`$ lines $`V=(x_1,\dots,x_N)`$, repetitions allowed, let $`\kappa(V)=\sum_{i \lt j}\kappa(x_i,x_j)`$. For $`N=dk+r`$ with $`0\le r \lt d`$ let $`T_d(N)=\frac{dk(k-1)}2+rk`$.
 
-**Theorem 1.** Let $`4\le d\le 52`$ and let $`\mu`$ be a probability measure on the lines of $`\mathbb R^d`$.
+**Theorem 1.** Let $`4\le d\le 52`$ and let $`\mu`$ be a probability measure on the lines of $`ℝ^d`$.
 
 (a) We have
 
@@ -28,9 +28,9 @@ A measure is a Borel measure on the compact space of lines of $`\mathbb R^d`$. F
 (M_d)\qquad \int\int\kappa(x,y)\ d\mu(x)\ d\mu(y)\ \ge\ \frac1d .
 ```
 
-(b) Equality holds if and only if there is an orthogonal decomposition $`\mathbb R^d=V_1\oplus\dots\oplus V_r`$ into lines and planes with these three properties. The measure $`\mu`$ is carried by the lines that lie in one of the $`V_i`$. The lines in $`V_i`$ have mass $`\dim V_i/d`$. For each plane $`V_i`$ the restriction of $`\mu`$ to the lines of $`V_i`$ is invariant under the quarter turn of $`V_i`$.
+(b) Equality holds if and only if there is an orthogonal decomposition $`ℝ^d=V_1\oplus\dots\oplus V_r`$ into lines and planes with these three properties. The measure $`\mu`$ is carried by the lines that lie in one of the $`V_i`$. The lines in $`V_i`$ have mass $`\dim V_i/d`$. For each plane $`V_i`$ the restriction of $`\mu`$ to the lines of $`V_i`$ is invariant under the quarter turn of $`V_i`$.
 
-(c) Let $`d`$ divide $`N`$. Then $`\kappa(V)\ge T_d(N)`$ for all $`N`$ lines $`V`$ in $`\mathbb R^d`$, repetitions allowed. Equality holds if and only if $`\mathbb R^d`$ is an orthogonal sum of lines and planes such that each of these lines occurs exactly $`N/d`$ times in $`V`$, and each of these planes contains exactly $`2N/d`$ lines of $`V`$, counted with multiplicity, which form a multiset that is invariant under the quarter turn of the plane.
+(c) Let $`d`$ divide $`N`$. Then $`\kappa(V)\ge T_d(N)`$ for all $`N`$ lines $`V`$ in $`ℝ^d`$, repetitions allowed. Equality holds if and only if $`ℝ^d`$ is an orthogonal sum of lines and planes such that each of these lines occurs exactly $`N/d`$ times in $`V`$, and each of these planes contains exactly $`2N/d`$ lines of $`V`$, counted with multiplicity, which form a multiset that is invariant under the quarter turn of the plane.
 
 The proof is an induction on $`d`$. The step uses $`(M_{d-1})`$ and an inequality for three lines. Three lines have three parameters in every dimension, and the inequality does not contain $`d`$. A program proves it for four sets of constants. All $`d`$ from $`4`$ to $`52`$ follow by interpolation.
 
@@ -76,7 +76,7 @@ and let $`\varepsilon(P,S)=-1`$ if $`\frac12`$ lies strictly between $`P`$ and $
 e(t)=\big(l_0(t),l_1(t),l_2(t),\cos\pi t-1\big),\qquad o(t)=\big(w_0(t),w_1(t),w_2(t),\sin\pi t\big),\qquad l(t)=\big(l_0(t),l_1(t),l_2(t)\big).
 ```
 
-The constants are two numbers $`\eta,m`$, symmetric matrices $`N_2,N_3`$ of size $`4`$ and $`N_M`$ of size $`3`$, and vectors $`t_2,t_3,t_M\in\mathbb R^3`$. The vectors $`e(t),o(t),l(t)`$ are used as columns. The constants define
+The constants are two numbers $`\eta,m`$, symmetric matrices $`N_2,N_3`$ of size $`4`$ and $`N_M`$ of size $`3`$, and vectors $`t_2,t_3,t_M\in ℝ^3`$. The vectors $`e(t),o(t),l(t)`$ are used as columns. The constants define
 
 ```math
 A_2(P,S)=e(P)^TN_2\ e(S)+\varepsilon(P,S)\sum_ct_{2,c}\ b_c(P,S),
@@ -173,7 +173,7 @@ Let $`d\ge4`$, let constants with (E1) to (E5) be given, and put
 C_2=\frac{d-2}{d-1}A_2,\qquad C_3=\frac{d-2}{d+1}A_3,\qquad C_1=O-C_3,\qquad C_0=c_d+E-\beta(A_2+M).
 ```
 
-Let $`P_2,P_3`$ be the Gegenbauer polynomials of $`\mathbb R^{d-1}`$ with value $`1`$ at $`1`$:
+Let $`P_2,P_3`$ be the Gegenbauer polynomials of $`ℝ^{d-1}`$ with value $`1`$ at $`1`$:
 
 ```math
 P_2(s)=\frac{(d-1)s^2-1}{d-2},\qquad P_3(s)=\frac{(d+1)s^3-3s}{d-2}.
@@ -221,7 +221,7 @@ A continuous symmetric function $`k`$ on $`[0,1]^2`$ is called *positive semidef
 
 **Lemma 1.4.** Suppose that $`A_2,A_3,C_0,C_1`$ are positive semidefinite, that $`M`$ is a finite sum, or an integral, of products $`b(P)b(S)`$ of bounded functions $`b\ge0`$ with $`b(0)=0`$, and that $`(M_{d-1})`$ holds. Then $`K_z`$ satisfies (P).
 
-*Proof.* The function $`P_k(\langle u,v\rangle)`$ is positive semidefinite on the unit sphere of $`z^\perp=\mathbb R^{d-1}`$ (Schoenberg [Sch]). Products of positive semidefinite functions are positive semidefinite. So the first four terms of $`K_z`$ give at least $`0`$. (Lines $`x=z`$ have no direction $`u`$, but there $`C_1=C_2=C_3=0`$, so $`u`$ can be chosen freely.) For the last term take one product $`b(P)b(S)`$. Let $`\nu'`$ be the image of the measure $`b(\alpha(x,z))\ d\nu(x)`$ on the lines of $`z^\perp`$ under the projection. The line $`z`$ itself does not matter because $`b(0)=0`$. Then
+*Proof.* The function $`P_k(\langle u,v\rangle)`$ is positive semidefinite on the unit sphere of $`z^\perp=ℝ^{d-1}`$ (Schoenberg [Sch]). Products of positive semidefinite functions are positive semidefinite. So the first four terms of $`K_z`$ give at least $`0`$. (Lines $`x=z`$ have no direction $`u`$, but there $`C_1=C_2=C_3=0`$, so $`u`$ can be chosen freely.) For the last term take one product $`b(P)b(S)`$. Let $`\nu'`$ be the image of the measure $`b(\alpha(x,z))\ d\nu(x)`$ on the lines of $`z^\perp`$ under the projection. The line $`z`$ itself does not matter because $`b(0)=0`$. Then
 
 ```math
 \int\int b(P)\ b(S)\ (\beta-\psi')\ d\nu\ d\nu=\int\int\Big(\kappa(x',y')-\frac1{d-1}\Big)d\nu'(x')\ d\nu'(y')\ \ge\ 0
@@ -562,12 +562,12 @@ The sum is $`(a+b+g)\big(-1-\eta-2(1+\eta)-2(a_1+m_1)+m\big)`$. This is $`0`$ by
 Let $`b=\beta a`$ and $`g=tb`$ with $`\beta,t\in[0,1]`$. Let
 
 ```math
-\mathcal E(a',\beta,t)=\int_0^1\Big[G_{ab}+t\ G_{ag}+s\beta\big(G_{bb}+2t\ G_{bg}+t^2G_{gg}\big)\Big](a',\ s\beta a',\ s\beta ta')\ ds ,
+ℰ(a',\beta,t)=\int_0^1\Big[G_{ab}+t\ G_{ag}+s\beta\big(G_{bb}+2t\ G_{bg}+t^2G_{gg}\big)\Big](a',\ s\beta a',\ s\beta ta')\ ds ,
 ```
 
 where the subscripts are second partial derivatives.
 
-**Claim 1.21 (boxes).** (i) In branch 1, for both types, $`\frac1a\int_0^a\mathcal E(a',\beta,t)\ da' \lt 0`$ for all $`0 \lt a\le a_0`$ and $`\beta,t\in[0,1]`$. (ii) In branch 2, $`\frac1a\int_0^a\mathcal E(a',\beta,t)\ da'-\frac{2mt}{a_0} \lt 0`$ for all $`0 \lt a\le a_0`$, $`\beta\in[0,1]`$ and $`0\le t\le1.01\sin\frac{\pi a_0}2`$.
+**Claim 1.21 (boxes).** (i) In branch 1, for both types, $`\frac1a\int_0^aℰ(a',\beta,t)\ da' \lt 0`$ for all $`0 \lt a\le a_0`$ and $`\beta,t\in[0,1]`$. (ii) In branch 2, $`\frac1a\int_0^aℰ(a',\beta,t)\ da'-\frac{2mt}{a_0} \lt 0`$ for all $`0 \lt a\le a_0`$, $`\beta\in[0,1]`$ and $`0\le t\le1.01\sin\frac{\pi a_0}2`$.
 
 **Lemma 1.22.** $`G \lt 0`$ in the frame region if $`b \gt 0`$.
 
@@ -580,12 +580,12 @@ G_b(a,sb,sg)=\int_0^1\big[a\ G_{ab}+sb\ G_{bb}+sg\ G_{bg}\big](ra,rsb,rsg)\ dr ,
 and the same for $`G_g`$, with the additional term $`-2m`$ in branch 2. We divide by $`ab`$ and put $`a'=ra`$:
 
 ```math
-\frac{G(a,b,g)}{ab}=\frac1a\int_0^a\mathcal E(a',\beta,t)\ da'\quad\Big(-\frac{2mt}a\ \text{ in branch 2}\Big).
+\frac{G(a,b,g)}{ab}=\frac1a\int_0^aℰ(a',\beta,t)\ da'\quad\Big(-\frac{2mt}a\ \text{ in branch 2}\Big).
 ```
 
 In branch 1 this is negative by Claim 1.21. Branch 2 is needed only for $`\cos\psi_z \lt 0`$, that is $`\sin\frac{\pi g}2 \lt \sin\frac{\pi a}2\sin\frac{\pi b}2`$. As $`\sin(t\bar b)\ge t\sin\bar b`$, this gives $`t \lt \sin\frac{\pi a}2\le\sin\frac{\pi a_0}2`$. And $`-\frac{2mt}a\le-\frac{2mt}{a_0}`$. ∎
 
-*How the program proves Claim 1.21.* It covers the rectangle of the $`(\beta,t)`$ by boxes. For one box it divides $`[0,a_0]`$ into cells $`0=c_0 \lt c_1 \lt \dots \lt c_n=a_0`$ and computes an upper bound $`H_i`$ of $`\mathcal E`$ for $`a'`$ in the $`i`$-th cell and $`(\beta,t)`$ in the box. The integral over $`s`$ is divided into pieces. On each piece the second derivatives are enclosed, and the weights $`1`$ and $`s`$ are integrated exactly. For $`a`$ in the $`i`$-th cell the mean of the step function $`H`$ over $`[0,a]`$ is monotone in $`a`$, so it is at most the larger one of its values at $`c_{i-1}`$ and $`c_i`$. So it is enough that $`\sum_{j\le i}H_j(c_j-c_{j-1}) \lt 0`$ for all $`i`$. If this fails, the box is divided, or the cells are made finer.
+*How the program proves Claim 1.21.* It covers the rectangle of the $`(\beta,t)`$ by boxes. For one box it divides $`[0,a_0]`$ into cells $`0=c_0 \lt c_1 \lt \dots \lt c_n=a_0`$ and computes an upper bound $`H_i`$ of $`ℰ`$ for $`a'`$ in the $`i`$-th cell and $`(\beta,t)`$ in the box. The integral over $`s`$ is divided into pieces. On each piece the second derivatives are enclosed, and the weights $`1`$ and $`s`$ are integrated exactly. For $`a`$ in the $`i`$-th cell the mean of the step function $`H`$ over $`[0,a]`$ is monotone in $`a`$, so it is at most the larger one of its values at $`c_{i-1}`$ and $`c_i`$. So it is enough that $`\sum_{j\le i}H_j(c_j-c_{j-1}) \lt 0`$ for all $`i`$. If this fails, the box is divided, or the cells are made finer.
 
 ## 1.14 The programs
 
@@ -664,7 +664,7 @@ Let $`4\le d\le52`$ and suppose that $`(M_{d-1})`$ holds. For $`d=4`$ this is $`
 F(x,y,z) \lt 3\left(1-\frac1d\right)\quad\text{for all these triples and all }4\le d\le52.\qquad\text{(1.11)}
 ```
 
-**Remark 1.2 (what is used in $`\mathbb R^3`$).** Only the inequality $`(M_3)`$ is used, not its cases of equality. It is enough to know it for $`N`$ lines and all $`N`$ that are divisible by $`3`$, because the uniform measures on such sets are weakly dense in the probability measures and $`\kappa`$ is continuous.
+**Remark 1.2 (what is used in $`ℝ^3`$).** Only the inequality $`(M_3)`$ is used, not its cases of equality. It is enough to know it for $`N`$ lines and all $`N`$ that are divisible by $`3`$, because the uniform measures on such sets are weakly dense in the probability measures and $`\kappa`$ is continuous.
 
 ## 1.16 Proof of Theorem 1 (b): the cases of equality
 
@@ -714,7 +714,7 @@ If $`N=dk`$, the right side is $`\frac{dk(k-1)}2=T_d(N)`$. The case of equality 
 - **The positivity of the kernels and (E1) to (E5)** are checked in exact arithmetic with fractions, by two programs. Here one trusts Python and about 110 to 120 lines of code in each of the two programs.
 - **Proposition 1.12** rests on box programs in double precision. One trusts that the code computes the formulas of sections 1.8 to 1.13; that every operation of the processor is rounded correctly and that the compiler does not change the order of the operations (it is called with `-ffp-contract=off` and without fast-math options); and the errors of the C library that are stated in section 1.14. The script `test_library_functions.py` compares the enclosures of these functions with values of 40 digits at 20,000 random points for each function. All true values lie inside. This is a test, not a proof.
 - **Two programs.** The second program is not a formal proof either, but an error in one of the two programs would have to be matched by an error in the other. Section 1.14 says what they share.
-- **The formulas** were compared with the definition by numbers: `check_formulas.py` computes $`F-3(1-\frac1d)`$ from vectors in $`\mathbb R^d`$ and from Lemma 1.11 for 360,000 random triples in the dimensions $`4,6,8,20,52`$, and it compares both box programs with Lemma 1.11 at 1,000 to 3,000 random points for each region and each set.
+- **The formulas** were compared with the definition by numbers: `check_formulas.py` computes $`F-3(1-\frac1d)`$ from vectors in $`ℝ^d`$ and from Lemma 1.11 for 360,000 random triples in the dimensions $`4,6,8,20,52`$, and it compares both box programs with Lemma 1.11 at 1,000 to 3,000 random points for each region and each set.
 
 ## 1.19 Files and commands
 

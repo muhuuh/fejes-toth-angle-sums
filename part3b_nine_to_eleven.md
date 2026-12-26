@@ -14,7 +14,7 @@ In this section $`x,y`$ are two lines, called the *base*, and $`v,l`$ two furthe
 
 **Lemma 3.16 (gluing).** Let all pairs of $`\lbrace v,l,x,y\rbrace`$ except possibly $`v,l`$ be acute, $`c_{xy}\lt 1`$, and $`\Phi(x,y)\ge 0`$. Then $`E_{vlxy}\ge E_{vxy}+E_{lxy}`$.
 
-*Proof.* For $`s\in\mathbb R^2`$ let $`W(s)=\max_{b\ge 0}\bigl[2s\cdot b-b_x^2-b_y^2-2c_{xy}b_xb_y\bigr]`$. $`W`$ is convex and continuously differentiable with $`\nabla W=2b\ge 0`$, where $`b`$ is the maximizer. It is piecewise quadratic, and $`\frac12W''`$ is one of four matrices: the inverse of the Gram matrix of $`x,y`$, $`\mathrm{diag}(1,0)`$, $`\mathrm{diag}(0,1)`$, or $`0`$. Let $`s=(a_x,a_y)`$, $`f=(c_{vx},c_{vy})`$, $`g=(c_{lx},c_{ly})`$. For each of the four matrices $`A`$ we have $`f^TAg\ge 0`$; for the first one $`f^TAg=\Phi(x,y)/(1-c_{xy}^2)`$. Along every segment $`\nabla W`$ is continuous and piecewise linear, and on each piece its derivative is given by one of the four matrices $`2A`$. So for $`\xi,\eta\ge 0`$
+*Proof.* For $`s\in ℝ^2`$ let $`W(s)=\max_{b\ge 0}\bigl[2s\cdot b-b_x^2-b_y^2-2c_{xy}b_xb_y\bigr]`$. $`W`$ is convex and continuously differentiable with $`\nabla W=2b\ge 0`$, where $`b`$ is the maximizer. It is piecewise quadratic, and $`\frac12W''`$ is one of four matrices: the inverse of the Gram matrix of $`x,y`$, $`\mathrm{diag}(1,0)`$, $`\mathrm{diag}(0,1)`$, or $`0`$. Let $`s=(a_x,a_y)`$, $`f=(c_{vx},c_{vy})`$, $`g=(c_{lx},c_{ly})`$. For each of the four matrices $`A`$ we have $`f^TAg\ge 0`$; for the first one $`f^TAg=\Phi(x,y)/(1-c_{xy}^2)`$. Along every segment $`\nabla W`$ is continuous and piecewise linear, and on each piece its derivative is given by one of the four matrices $`2A`$. So for $`\xi,\eta\ge 0`$
 
 ```math
 W(s-\xi f-\eta g)-W(s-\xi f)-W(s-\eta g)+W(s)=\int_0^1\int_0^1\xi\eta\ f^TW''(s-\sigma\xi f-\tau\eta g)\ g\ d\sigma d\tau\ \ge 0 .\qquad\text{(3.16)}
@@ -60,7 +60,7 @@ and the last bracket is at most $`(a_v-P)^2+(a_l-R)^2+2c_{vl}^+PR=H_{vl}`$. Henc
 
 *Proof.* $`\Phi=c_{lx}(c_{vx}-c_{xy}c_{vy})+c_{ly}(c_{vy}-c_{xy}c_{vx})`$. One of the brackets is negative. Let $`c_{vy}\lt c_{xy}c_{vx}`$; the other case is symmetric. Then $`x`$ beats $`\lbrace v,y\rbrace`$ and the first bracket is positive. If $`c_{lx}\gt c_{xy}c_{ly}`$, then $`\Phi\ge c_{ly}\bigl[c_{xy}c_{vx}-c_{xy}^2c_{vy}+c_{vy}-c_{xy}c_{vx}\bigr]=c_{ly}c_{vy}(1-c_{xy}^2)\gt 0`$, a contradiction. So $`y`$ beats $`\lbrace l,x\rbrace`$. ∎
 
-**Proposition 3.19.** Let $`R=\lbrace v,l,i,j,k\rbrace`$ be five lines in $`\mathbb R^4`$ such that all pairs are free except $`v,l`$, and $`c_{vl}\le 0`$. Then $`R`$ has a good partition.
+**Proposition 3.19.** Let $`R=\lbrace v,l,i,j,k\rbrace`$ be five lines in $`ℝ^4`$ such that all pairs are free except $`v,l`$, and $`c_{vl}\le 0`$. Then $`R`$ has a good partition.
 
 *Proof.* Let $`A=\lbrace i,j,k\rbrace`$ be the *core*; $`x,y,z`$ always denote the three core lines in some order. We use (3.7). Recall that $`H_{vl}=0`$ and that $`E`$ grows with the set (Lemma 3.3). We often apply Proposition 3.15 to $`v+A`$ or $`l+A`$. It returns a merged pair or singles.
 
@@ -129,7 +129,7 @@ E_{lxy}+E_{v+A}+E_{vlyz}+E_{vlxz}\ge\bigl[E_{lxy}+E_{lyz}+E_{lxz}\bigr]+E_{v+A}+
 
 ## 3.8 Five pairwise acute lines: a good pivot
 
-**Proposition 3.20.** Let $`R`$ be five pairwise free lines in $`\mathbb R^4`$ and $`w\in R`$. Suppose $`w`$ beats no pair, and $`X^w_i+X^w_j\le 1`$ for all pairs $`i,j\in R-w`$. Then:
+**Proposition 3.20.** Let $`R`$ be five pairwise free lines in $`ℝ^4`$ and $`w\in R`$. Suppose $`w`$ beats no pair, and $`X^w_i+X^w_j\le 1`$ for all pairs $`i,j\in R-w`$. Then:
 
 (i) For all $`p\ne q`$ in $`R-w`$
 
@@ -255,7 +255,7 @@ where we used $`Y_p+Y_q=\rho+\mu`$. ∎
 
 ## 3.9 Five pairwise acute lines: two certificates
 
-Let $`R=\lbrace 0,1,2,3,4\rbrace`$ be five pairwise free lines in $`\mathbb R^4`$. A *longest* line is a line with the largest $`t_i`$.
+Let $`R=\lbrace 0,1,2,3,4\rbrace`$ be five pairwise free lines in $`ℝ^4`$. A *longest* line is a line with the largest $`t_i`$.
 
 **Proposition 3.21 (certificate A).** If a longest line beats a pair, then $`R`$ has a good partition.
 
@@ -574,7 +574,7 @@ The program `test_rows.py` tests the inequalities, the logic clauses and the two
 
 ## 3.14 Two remarks
 
-**The inequality is sharp in $`\mathbb R^4`$.** Let $`e_1,e_2,e_3,f`$ be an orthonormal basis and $`0\le p\lt 1`$. Take the six lines $`y_i=e_i`$, $`x_i=\sqrt{1-p}\ e_i+\sqrt p\ f`$ and the vector
+**The inequality is sharp in $`ℝ^4`$.** Let $`e_1,e_2,e_3,f`$ be an orthonormal basis and $`0\le p\lt 1`$. Take the six lines $`y_i=e_i`$, $`x_i=\sqrt{1-p}\ e_i+\sqrt p\ f`$ and the vector
 
 ```math
 u=\frac{\sqrt{1-p}}{1+p}(e_1+e_2+e_3)+\frac{2\sqrt p}{1+p}\ f .
@@ -588,7 +588,7 @@ F_2=6+\frac{3(1-p)}{(1+p)^2}-\frac{6p}{1+p}=\frac{9+3p}{(1+p)^2}=3|u|^2 .
 
 There is equality for every $`p`$. So there is no room for rough estimates.
 
-**The inequality is false in $`\mathbb R^5`$.** Let $`e_1,\dots,e_4,f`$ be an orthonormal basis of $`\mathbb R^5`$. Take the eight lines $`y_i=e_i`$, $`x_i=\sqrt{7/8}\ e_i+\sqrt{1/8}\ f`$, $`i=1,\dots,4`$, and
+**The inequality is false in $`ℝ^5`$.** Let $`e_1,\dots,e_4,f`$ be an orthonormal basis of $`ℝ^5`$. Take the eight lines $`y_i=e_i`$, $`x_i=\sqrt{7/8}\ e_i+\sqrt{1/8}\ f`$, $`i=1,\dots,4`$, and
 
 ```math
 u=\tfrac45(e_1+e_2+e_3+e_4)+\bigl(\sqrt 8-\tfrac45\sqrt 7\bigr)f .
